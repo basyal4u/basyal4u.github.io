@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T00:30:37.266292+00:00",
+  "generatedAt": "2026-12-08T07:07:17.330166+00:00",
   "cadence": "Every 48 hours",
-  "method": "Publisher RSS/Atom metadata; summaries link to original sources.",
+  "method": "Publisher feeds and public article excerpts; summaries link to original sources.",
   "sources": [
     {
       "source": "Hugging Face",
@@ -20,15 +20,13 @@
     },
     {
       "source": "MIT Sloan",
-      "status": "unavailable",
-      "items": 0,
-      "detail": "HTTPError"
+      "status": "ok",
+      "items": 6
     },
     {
       "source": "Harvard Business Review",
-      "status": "unavailable",
-      "items": 0,
-      "detail": "HTTPError"
+      "status": "ok",
+      "items": 6
     },
     {
       "source": "TechCrunch AI",
@@ -42,12 +40,107 @@
     },
     {
       "source": "HBR IdeaCast",
-      "status": "unavailable",
-      "items": 0,
-      "detail": "HTTPError"
+      "status": "ok",
+      "items": 6
     }
   ],
   "items": [
+    {
+      "id": "arxiv.org-5a0e934a843050",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the…",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "LLM"
+      ],
+      "published": "2026-12-08T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-ce96d387f3859b",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are…",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "LLM"
+      ],
+      "published": "2026-12-08T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-b9b8f94e0c9391",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts,…",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-08T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-41199a7d18823a",
+      "title": "OwnPI: Your Own Principal Investigator",
+      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific…",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-08T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-d5677cb17efcfa",
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the…",
+      "url": "https://arxiv.org/abs/2612.06345",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-08T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-ceda3742fa9e5c",
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their…",
+      "url": "https://arxiv.org/abs/2612.06351",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-08T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
     {
       "id": "techcrunch.com-b9c85b8a188201",
       "title": "Instinct and DoorDash team up for agent-led deliveries",
@@ -99,7 +192,7 @@
     {
       "id": "blog.google-be4a6b22ba43fe",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Abstract intersecting boxes",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "source": "Google AI",
       "sourceUrl": "https://blog.google/technology/ai/rss/",
@@ -161,105 +254,57 @@
       "image": ""
     },
     {
-      "id": "arxiv.org-5a0e934a843050",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the…",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "source": "arXiv AI",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.AI",
-      "category": "Research",
+      "id": "hbr.org-39093ce121ddbc",
+      "title": "What Made Warren Buffett a Trusted Leader",
+      "summary": "His simple tennis metaphor provides a lasting lesson in how CEOs earn credibility through choices that rarely make headlines.",
+      "url": "https://hbr.org/2026/12/what-made-warren-buffett-a-trusted-leader",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
       "tags": [
-        "LLM"
+        "Business"
       ],
-      "published": "2026-12-07T05:00:00+00:00",
-      "accent": "navy",
+      "published": "2026-12-07T13:25:51+00:00",
+      "accent": "red",
       "readMinutes": 2,
-      "image": ""
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_07_2282445204-thumb-383x215.jpg"
     },
     {
-      "id": "arxiv.org-ce96d387f3859b",
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are…",
-      "url": "https://arxiv.org/abs/2612.06327",
-      "source": "arXiv AI",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.AI",
-      "category": "Research",
+      "id": "hbr.org-81b89ecd8dfb0b",
+      "title": "Use Game Theory to Anticipate Your Competitor’s Next Move",
+      "summary": "The method can help business leaders think several steps ahead and make smarter strategic decisions.",
+      "url": "https://hbr.org/2026/12/use-game-theory-to-anticipate-your-competitors-next-move",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
       "tags": [
-        "LLM"
+        "Business"
       ],
-      "published": "2026-12-07T05:00:00+00:00",
-      "accent": "navy",
+      "published": "2026-12-07T13:15:58+00:00",
+      "accent": "red",
       "readMinutes": 2,
-      "image": ""
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_07_PrangVipaluk-383x215.jpg"
     },
     {
-      "id": "arxiv.org-b9b8f94e0c9391",
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts,…",
-      "url": "https://arxiv.org/abs/2612.06334",
-      "source": "arXiv AI",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.AI",
-      "category": "Research",
+      "id": "hbr.org-35a47a1fe5ca0f",
+      "title": "The “Invisible Anxiety” Fueling Remote Employees’ Communication",
+      "summary": "Leaders need to understand why their remote team members are often more responsive—and more exhausted.",
+      "url": "https://hbr.org/2026/12/the-invisible-anxiety-fueling-remote-employees-communication",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
       "tags": [
-        "Research"
+        "Business"
       ],
-      "published": "2026-12-07T05:00:00+00:00",
-      "accent": "navy",
+      "published": "2026-12-07T13:05:56+00:00",
+      "accent": "red",
       "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-41199a7d18823a",
-      "title": "OwnPI: Your Own Principal Investigator",
-      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific…",
-      "url": "https://arxiv.org/abs/2612.06341",
-      "source": "arXiv AI",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-07T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-d5677cb17efcfa",
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the…",
-      "url": "https://arxiv.org/abs/2612.06345",
-      "source": "arXiv AI",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-07T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-ceda3742fa9e5c",
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their…",
-      "url": "https://arxiv.org/abs/2612.06351",
-      "source": "arXiv AI",
-      "sourceUrl": "https://export.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-07T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_07_98310871-383x215.jpg"
     },
     {
       "id": "huggingface.co-40bcf391c440e7",
       "title": "Harness Adapters for All, Now!",
-      "summary": "Open the original source for the complete update.",
+      "summary": "The community is training harness adapters to make open-weight models work better in the tools people already use. We’ll show what we learned from training Inkling 2 Mini adapters for six harnesses, how we chose tasks and evaluated the results, and how to use the same recipe to train an adapter for your own model and harness.",
       "url": "https://huggingface.co/blog/harness-adapters-for-all",
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog/feed.xml",
@@ -270,12 +315,12 @@
       "published": "2026-12-07T00:00:00+00:00",
       "accent": "violet",
       "readMinutes": 2,
-      "image": ""
+      "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
     },
     {
       "id": "huggingface.co-294380d1fa5d8b",
       "title": "Ash: a leading Physical AI model built for the edge",
-      "summary": "Open the original source for the complete update.",
+      "summary": "While a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for computing and memory on a board already busy enough running the controller's stack (movement, perception, energy…",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog/feed.xml",
@@ -286,12 +331,44 @@
       "published": "2026-12-04T15:30:06+00:00",
       "accent": "violet",
       "readMinutes": 2,
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
+    },
+    {
+      "id": "hbr.org-2c793ac4d84510",
+      "title": "Help Your Employees Reclaim Focus",
+      "summary": "New research quantifies how frequently workers shift between tasks—and the toll of this constant switching.",
+      "url": "https://hbr.org/2026/12/help-your-employees-reclaim-focus",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-04T13:15:50+00:00",
+      "accent": "red",
+      "readMinutes": 2,
       "image": ""
+    },
+    {
+      "id": "hbr.org-e404b26cb0e9ae",
+      "title": "What Every Board Needs to Know About Quantum Computing",
+      "summary": "And the decisions leaders can start making today.",
+      "url": "https://hbr.org/2026/12/what-every-board-needs-to-know-about-quantum-computing",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
+      "tags": [
+        "Business"
+      ],
+      "published": "2026-12-04T13:05:09+00:00",
+      "accent": "red",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_04_2187726936-383x215.jpg"
     },
     {
       "id": "huggingface.co-dbb2285f26a416",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "Open the original source for the complete update.",
+      "summary": "Following the architectural preview in Qwen3.8-Flash-Next, Qwen4-35B-A3B brings Qwen's full next-generation hybrid design into production. It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters and ~3.8B active parameters per token and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total). It supports native text,…",
       "url": "https://huggingface.co/blog/qwen4",
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog/feed.xml",
@@ -302,12 +379,12 @@
       "published": "2026-12-04T00:00:00+00:00",
       "accent": "violet",
       "readMinutes": 2,
-      "image": ""
+      "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
     },
     {
       "id": "blog.google-cc1f9018dde7f1",
       "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Mid-conversation instruction and tool changes preview",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "source": "Google AI",
       "sourceUrl": "https://blog.google/technology/ai/rss/",
@@ -323,7 +400,7 @@
     {
       "id": "blog.google-37e2b0d2c2bfc4",
       "title": "The latest AI news we announced in November 2026",
-      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "summary": "Here are Google’s latest AI updates from November 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "source": "Google AI",
       "sourceUrl": "https://blog.google/technology/ai/rss/",
@@ -339,7 +416,7 @@
     {
       "id": "huggingface.co-c794660dc50f35",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "Open the original source for the complete update.",
+      "summary": "We're introducing Molmo 3, a vision-language family of models with open weights, data, and code that brings together scene geometry understanding, 3D grounding, and spatial and embodied reasoning while retaining Molmo 2's general image and video understanding capabilities.",
       "url": "https://huggingface.co/blog/allenai/molmo3",
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog/feed.xml",
@@ -350,12 +427,12 @@
       "published": "2026-12-03T15:55:32+00:00",
       "accent": "violet",
       "readMinutes": 2,
-      "image": ""
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png"
     },
     {
       "id": "blog.google-7269235ed2cd95",
       "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "source": "Google AI",
       "sourceUrl": "https://blog.google/technology/ai/rss/",
@@ -369,36 +446,85 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
     },
     {
+      "id": "hbr.org-eb23c44aca8968",
+      "title": "Board Reviews Should Look Beyond the Boardroom",
+      "summary": "Why evaluations often fall short—and how to do better.",
+      "url": "https://hbr.org/2026/12/board-reviews-should-look-beyond-the-boardroom",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
+      "tags": [
+        "Business"
+      ],
+      "published": "2026-12-03T13:25:58+00:00",
+      "accent": "red",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_03_636744412-383x215.jpg"
+    },
+    {
+      "id": "hbr.org-5ec0946484c569",
+      "title": "Innovation Summit 2026: HCLTech’s C Vijayakumar on Pivoting for the AI Era",
+      "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, C Vijayakumar, CEO of HCLTech, talks with Alison Beard about how to lead with transparent communication in times of transition, the company’s ambitions plan to double their revenue with half the people, and the challenges enterprises face in scaling AI adoption. The November 12…",
+      "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-hcltechs-c-vijayakumar-on-pivoting-for-the-ai-era",
+      "source": "HBR IdeaCast",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness/ideacast",
+      "category": "Podcast",
+      "tags": [
+        "Information Systems"
+      ],
+      "published": "2026-12-03T11:04:25+00:00",
+      "accent": "gold",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/podcasts/1400-hbr-ideacast-lg-3.jpg"
+    },
+    {
       "id": "huggingface.co-89c5d2b005a4a4",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "summary": "Open the original source for the complete update.",
+      "summary": "Today, Tether AI Research is proud to announce VisionPsy2, the next generation of our lightweight, on-device multimodal model family.",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog/feed.xml",
       "category": "AI & ML",
       "tags": [
-        "AI & ML"
+        "Research"
       ],
       "published": "2026-12-03T05:01:31+00:00",
       "accent": "violet",
       "readMinutes": 2,
-      "image": ""
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif"
     },
     {
       "id": "huggingface.co-1892b127ca8ef8",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "summary": "Open the original source for the complete update.",
+      "summary": "Most existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that never arise in English. An agent may confuse a letter with a digit that shares its pronunciation, use a verb form that does not…",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "source": "Hugging Face",
       "sourceUrl": "https://huggingface.co/blog/feed.xml",
       "category": "AI & ML",
       "tags": [
-        "AI & ML"
+        "Information Systems",
+        "Research"
       ],
       "published": "2026-12-02T15:06:47+00:00",
       "accent": "violet",
       "readMinutes": 2,
-      "image": ""
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png"
+    },
+    {
+      "id": "hbr.org-0078813739218c",
+      "title": "Hierarchies Aren’t Bad. Most Just Need Fixing.",
+      "summary": "Hierarchies are often associated with bureaucracy: slow, risk-averse, unproductive. But according to Nir Halevy, a professor at Stanford University, the problem isn’t the structure. It’s whether the hierarchy is functioning well or not. He explains how to diagnose and fix common problems so that your organization reaps the benefits of a good hierarchical…",
+      "url": "https://hbr.org/podcast/2026/12/hierarchies-arent-bad-most-just-need-fixing",
+      "source": "HBR IdeaCast",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness/ideacast",
+      "category": "Podcast",
+      "tags": [
+        "Podcast"
+      ],
+      "published": "2026-12-01T11:03:05+00:00",
+      "accent": "gold",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/podcasts/1400-hbr-ideacast-lg-3.jpg"
     },
     {
       "id": "www.microsoft.com-83a0658b69c401",
@@ -419,7 +545,7 @@
     {
       "id": "blog.google-8aca65860ea3c3",
       "title": "How agents are reshaping software engineering",
-      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "source": "Google AI",
       "sourceUrl": "https://blog.google/technology/ai/rss/",
@@ -449,84 +575,52 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
     },
     {
-      "id": "www.microsoft.com-23b0b78bf30603",
-      "title": "Can AI help build a healthier future?",
-      "summary": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric Topol of Scripps Research explore these questions and more. The post Can AI help build a healthier future? appeared first on Microsoft…",
-      "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
-      "source": "Microsoft Research",
-      "sourceUrl": "https://www.microsoft.com/en-us/research/feed/",
-      "category": "Research",
+      "id": "hbr.org-ec538a9d575aa1",
+      "title": "Innovation Summit 2026: FedEx’s Raj Subramaniam on Innovating at the Speed of Global Commerce",
+      "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Raj Subramaniam, CEO of FedEx, talks with Adi Ignatius about how FedEx uses AI at scale, stays customer focused during rapid shifts in global supply chains, and continues to innovate while sticking to the company’s founding principals and culture. The November 12 Innovation Summit…",
+      "url": "https://hbr.org/podcast/2026/11/innovation-summit-2026-fedexs-raj-subramaniam-on-innovating-at-the-speed-of-global-commerce",
+      "source": "HBR IdeaCast",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness/ideacast",
+      "category": "Podcast",
       "tags": [
-        "Research"
+        "Business"
       ],
-      "published": "2026-11-17T16:52:17+00:00",
-      "accent": "cyan",
+      "published": "2026-11-25T11:06:22+00:00",
+      "accent": "gold",
       "readMinutes": 2,
-      "image": ""
+      "image": "https://hbr.org/resources/images/podcasts/1400-hbr-ideacast-lg-3.jpg"
     },
     {
-      "id": "www.microsoft.com-8451eda18f3aa6",
-      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
-      "summary": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only how to solve tasks, but also how to spend computation more effectively. The post TokenEconomizer: Learning from…",
-      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
-      "source": "Microsoft Research",
-      "sourceUrl": "https://www.microsoft.com/en-us/research/feed/",
-      "category": "Research",
+      "id": "sloanreview.mit.edu-241bc037454aae",
+      "title": "Four Habits of Tech-Savvy Leaders",
+      "summary": "Sidsel Sorensen / Ikon Images The new technology thundered onto the scene, generating fear and elation. Financial markets gyrated. An army of workers trained up quickly, many occupying jobs that had never existed before. Infrastructure no one could have anticipated needing was built at a breakneck pace. All the while, people hotly debated the technology’s…",
+      "url": "https://sloanreview.mit.edu/article/four-habits-of-tech-savvy-leaders/",
+      "source": "MIT Sloan",
+      "sourceUrl": "https://sloanreview.mit.edu/feed/",
+      "category": "Business",
       "tags": [
-        "Research"
+        "Business"
       ],
-      "published": "2026-11-16T17:01:35+00:00",
-      "accent": "cyan",
+      "published": "2026-11-24T12:00:48+00:00",
+      "accent": "orange",
       "readMinutes": 2,
-      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/fig1_teaser-scaled.png"
+      "image": "https://sloanreview.mit.edu/wp-content/uploads/2026/10/Swift_Savvy-1290x860-1.jpg"
     },
     {
-      "id": "www.microsoft.com-3ded89e2e5f95a",
-      "title": "Microsoft Research Focus – Edition #98",
-      "summary": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition #98 appeared first on Microsoft Research .",
-      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
-      "source": "Microsoft Research",
-      "sourceUrl": "https://www.microsoft.com/en-us/research/feed/",
-      "category": "Research",
+      "id": "hbr.org-52f191492f4916",
+      "title": "The Subtle Marketing Tactics That Shape What We Buy",
+      "summary": "‘Tis the season of shopping. But when customers fill their carts, are they making rational decisions about what to purchase? Or have brands been tugging the strings, deploying sophisticated psychological tactics to influence customers to spend more money? Aarron Atkinson-Toal, assistant professor of marketing at Durham University, explains how companies…",
+      "url": "https://hbr.org/podcast/2026/11/the-subtle-marketing-tactics-that-shape-what-we-buy",
+      "source": "HBR IdeaCast",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness/ideacast",
+      "category": "Podcast",
       "tags": [
-        "Research"
+        "Business"
       ],
-      "published": "2026-11-12T21:31:57+00:00",
-      "accent": "cyan",
+      "published": "2026-11-24T11:04:11+00:00",
+      "accent": "gold",
       "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "www.microsoft.com-1d554c42ba6f2a",
-      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
-      "summary": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or terminal access. A triggered model could quietly download and run attacker code,…",
-      "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
-      "source": "Microsoft Research",
-      "sourceUrl": "https://www.microsoft.com/en-us/research/feed/",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-11-10T20:52:56+00:00",
-      "accent": "cyan",
-      "readMinutes": 2,
-      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/MSR-BLG_LAZ_HERO.png"
-    },
-    {
-      "id": "www.microsoft.com-7ab25c6dd263a4",
-      "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
-      "summary": "AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing against them. It converts developer intent into a Verus specification, proves AI-generated code meets it for every input, and uses tests where proofs aren't…",
-      "url": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/",
-      "source": "Microsoft Research",
-      "sourceUrl": "https://www.microsoft.com/en-us/research/feed/",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-11-05T16:00:00+00:00",
-      "accent": "cyan",
-      "readMinutes": 2,
-      "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/PDDKitRecap-BlogHeroFeature-1400x788-1.jpg"
+      "image": "https://hbr.org/resources/images/podcasts/1400-hbr-ideacast-lg-3.jpg"
     }
   ]
 }
