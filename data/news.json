@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:01:14.662891+00:00",
+  "generatedAt": "2026-12-17T17:12:46.713281+00:00",
   "cadence": "Every 48 hours",
   "method": "Publisher feeds and public article excerpts; summaries link to original sources.",
   "sources": [
@@ -35,9 +35,8 @@
     },
     {
       "source": "arXiv AI",
-      "status": "cached",
-      "items": 6,
-      "detail": "The read operation timed out"
+      "status": "ok",
+      "items": 6
     },
     {
       "source": "HBR IdeaCast",
@@ -47,100 +46,425 @@
   ],
   "items": [
     {
-      "id": "techcrunch.com-bdbf3bef212298",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "summary": "Muse app will be available only on iOS in India at launch",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "id": "blog.google-839530fbda4853",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss/",
+      "category": "AI & ML",
+      "tags": [
+        "AI & ML"
+      ],
+      "published": "2026-12-17T17:00:00+00:00",
+      "accent": "blue",
+      "readMinutes": 2,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
+    },
+    {
+      "id": "techcrunch.com-fbd471c91c4963",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "category": "Industry",
       "tags": [
         "Industry"
       ],
-      "published": "2026-12-16T03:42:00+00:00",
+      "published": "2026-12-17T17:00:00+00:00",
       "accent": "green",
       "readMinutes": 2,
       "image": ""
     },
     {
-      "id": "techcrunch.com-244b9197c2f15e",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "id": "techcrunch.com-5537250a4071b8",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "category": "Industry",
       "tags": [
-        "Information Systems"
+        "Responsible AI",
+        "Research"
       ],
-      "published": "2026-12-15T23:48:41+00:00",
+      "published": "2026-12-17T15:21:16+00:00",
       "accent": "green",
       "readMinutes": 2,
       "image": ""
     },
     {
-      "id": "techcrunch.com-7bb051d5bf714a",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "id": "techcrunch.com-837108cf9ff089",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "category": "Industry",
+      "tags": [
+        "Industry"
+      ],
+      "published": "2026-12-17T14:30:22+00:00",
+      "accent": "green",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "blog.google-9536f9f14d7960",
+      "title": "What artists taught us about creative tools in 2026",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss/",
+      "category": "AI & ML",
+      "tags": [
+        "AI & ML"
+      ],
+      "published": "2026-12-17T14:00:00+00:00",
+      "accent": "blue",
+      "readMinutes": 2,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "hbr.org-a7d0d501e2e87a",
+      "title": "Nvidia’s Governance Crisis Is a Warning for Boards",
+      "summary": "Are you sure that your board would have done anything differently?",
+      "url": "https://hbr.org/2026/12/nvidias-governance-crisis-is-a-warning-for-boards",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
       "tags": [
         "Responsible AI"
       ],
-      "published": "2026-12-15T23:35:00+00:00",
+      "published": "2026-12-17T13:25:22+00:00",
+      "accent": "red",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec27_17_2307444562-383x215.jpg"
+    },
+    {
+      "id": "hbr.org-12b82736be41b5",
+      "title": "AI Is Rewriting the Economics of Fraud",
+      "summary": "What leaders need to know about how fraud is changing and how they can protect their organizations.",
+      "url": "https://hbr.org/2026/12/ai-is-rewriting-the-economics-of-fraud",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
+      "tags": [
+        "Business"
+      ],
+      "published": "2026-12-17T13:15:01+00:00",
+      "accent": "red",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_17_1411795095-383x215.jpg"
+    },
+    {
+      "id": "hbr.org-0484662d8773d1",
+      "title": "Innovation Summit 2026: Lumen Technologies’ Kate Johnson on Reinventing Infrastructure for the AI Era",
+      "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Kate Johnson, CEO of Lumen Technologies, talks with Adi Ignatius about driving enterprise-scale change, building strategic partnerships, and creating durable competitive advantage in a rapidly evolving technology landscape. The November 12 Innovation Summit brought together business…",
+      "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
+      "source": "HBR IdeaCast",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness/ideacast",
+      "category": "Podcast",
+      "tags": [
+        "Business",
+        "Information Systems"
+      ],
+      "published": "2026-12-17T12:03:20+00:00",
+      "accent": "gold",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/podcasts/1400-hbr-ideacast-lg-3.jpg"
+    },
+    {
+      "id": "arxiv.org-19ec5b89925c5d",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks…",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "LLM"
+      ],
+      "published": "2026-12-17T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-266c64539698f5",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk)…",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "LLM"
+      ],
+      "published": "2026-12-17T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-e617365201db4f",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a…",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "LLM"
+      ],
+      "published": "2026-12-17T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-79a1e89b9da779",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to…",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "Machine Learning",
+        "Research"
+      ],
+      "published": "2026-12-17T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-caa4b0f5df4970",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent…",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-17T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-3f9736d1002a46",
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "summary": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, their…",
+      "url": "https://arxiv.org/abs/2612.25247",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "LLM"
+      ],
+      "published": "2026-12-17T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "techcrunch.com-1602d01abd2f81",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "Industry",
+      "tags": [
+        "Business"
+      ],
+      "published": "2026-12-17T04:53:24+00:00",
       "accent": "green",
       "readMinutes": 2,
       "image": ""
     },
     {
-      "id": "techcrunch.com-43f118581d7a13",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "id": "techcrunch.com-624cc6e8f08120",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "category": "Industry",
       "tags": [
         "Industry"
       ],
-      "published": "2026-12-15T21:34:10+00:00",
+      "published": "2026-12-17T01:09:22+00:00",
       "accent": "green",
       "readMinutes": 2,
       "image": ""
     },
     {
-      "id": "techcrunch.com-14dc9c22096096",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "id": "techcrunch.com-5d5f694a882697",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "category": "Industry",
+      "tags": [
+        "Responsible AI",
+        "Research"
+      ],
+      "published": "2026-12-17T00:21:58+00:00",
+      "accent": "green",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "huggingface.co-2521eacaea280d",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and after deployment. The growing availability of open-weight models, public benchmarks and open-source evaluation tools has enabled a broader community of researchers to assess model capabilities, investigate potential…",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "category": "AI & ML",
+      "tags": [
+        "Responsible AI",
+        "Research"
+      ],
+      "published": "2026-12-17T00:00:00+00:00",
+      "accent": "violet",
+      "readMinutes": 2,
+      "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png"
+    },
+    {
+      "id": "huggingface.co-824bc9422260b8",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "summary": "We show how a simple training recipe can turn open models into effective teammates, matching the performance of larger swarms with a fraction of the tokens.",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "category": "AI & ML",
+      "tags": [
+        "AI & ML"
+      ],
+      "published": "2026-12-17T00:00:00+00:00",
+      "accent": "violet",
+      "readMinutes": 2,
+      "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png"
+    },
+    {
+      "id": "blog.google-68b223ca4c39b4",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss/",
+      "category": "AI & ML",
+      "tags": [
+        "AI & ML"
+      ],
+      "published": "2026-12-16T17:00:00+00:00",
+      "accent": "blue",
+      "readMinutes": 2,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "blog.google-49d14c1f92e54a",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/technology/ai/rss/",
+      "category": "AI & ML",
       "tags": [
         "Information Systems"
       ],
-      "published": "2026-12-15T20:49:47+00:00",
-      "accent": "green",
+      "published": "2026-12-16T16:00:00+00:00",
+      "accent": "blue",
       "readMinutes": 2,
-      "image": ""
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp"
     },
     {
-      "id": "techcrunch.com-5525b8f1937c56",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "category": "Industry",
+      "id": "hbr.org-541ff9e62ce4f5",
+      "title": "Research: Feedback Can Backfire When It’s Too Specific",
+      "summary": "A study of 1,718 white-collar workers found that being too detailed about employees’ weaknesses can hinder their development. Here’s what to do instead.",
+      "url": "https://hbr.org/2026/12/research-feedback-can-backfire-when-its-too-specific",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
       "tags": [
-        "Industry"
+        "Research"
       ],
-      "published": "2026-12-15T20:28:45+00:00",
-      "accent": "green",
+      "published": "2026-12-16T13:25:04+00:00",
+      "accent": "red",
       "readMinutes": 2,
-      "image": ""
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_16_2181904322-383x215.jpg"
+    },
+    {
+      "id": "hbr.org-95768f259d571c",
+      "title": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized.",
+      "summary": "Apple, Haier, and Bayer offer three different models.",
+      "url": "https://hbr.org/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
+      "tags": [
+        "Business"
+      ],
+      "published": "2026-12-16T13:15:18+00:00",
+      "accent": "red",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_16_1126105069-383x215.jpg"
+    },
+    {
+      "id": "hbr.org-48a7a2f9e92fb4",
+      "title": "The Comments on Your Social Media Ads Are Costing You Money",
+      "summary": "Treat comment moderation as part of paid media performance.",
+      "url": "https://hbr.org/2026/12/the-comments-on-your-social-media-ads-are-costing-you-money",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
+      "tags": [
+        "Business"
+      ],
+      "published": "2026-12-16T13:05:32+00:00",
+      "accent": "red",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_16_2182063253-383x215.jpg"
+    },
+    {
+      "id": "huggingface.co-19e31c1d63ba9b",
+      "title": "Hugging Face Memo Series",
+      "summary": "Given high interest among policy and decisionmakers, researchers, and community members around popular policy topics, we are launching a memo series that provides concise explanations, open source insights, and policy recommendations.",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "category": "AI & ML",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-16T12:20:44+00:00",
+      "accent": "violet",
+      "readMinutes": 2,
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png"
+    },
+    {
+      "id": "huggingface.co-f258e33b5eb5e3",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "This post looks best in dark mode: switch the theme at the bottom of the page.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "category": "AI & ML",
+      "tags": [
+        "AI & ML"
+      ],
+      "published": "2026-12-16T00:00:00+00:00",
+      "accent": "violet",
+      "readMinutes": 2,
+      "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif"
     },
     {
       "id": "huggingface.co-0eed3d618a97cb",
@@ -207,54 +531,6 @@
       "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png"
     },
     {
-      "id": "huggingface.co-7b1a45eb0a6a90",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary": "Tabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually trained models with a single, general-purpose foundation model. Across domains such as healthcare, finance, and engineering, TFMs offer the promise of both stronger predictive performance and substantially reduced model…",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "category": "AI & ML",
-      "tags": [
-        "Machine Learning"
-      ],
-      "published": "2026-12-15T15:13:08+00:00",
-      "accent": "violet",
-      "readMinutes": 2,
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif"
-    },
-    {
-      "id": "blog.google-a4534d543522bc",
-      "title": "How scientists really use AI, according to new data",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "category": "AI & ML",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-15T15:00:00+00:00",
-      "accent": "blue",
-      "readMinutes": 2,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "blog.google-77ed80f7ef22c5",
-      "title": "3 things we learned from 60 million AI interactions",
-      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "source": "Google AI",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "category": "AI & ML",
-      "tags": [
-        "AI & ML"
-      ],
-      "published": "2026-12-15T14:00:00+00:00",
-      "accent": "blue",
-      "readMinutes": 2,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp"
-    },
-    {
       "id": "hbr.org-72d74f4d9445ac",
       "title": "How “Identity Intelligence” Can Solve a Perennial Data Problem",
       "summary": "Is John Smith the same person as J.E. Smith? Here’s how to build a system that can find out.",
@@ -269,38 +545,6 @@
       "accent": "red",
       "readMinutes": 2,
       "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_15_2299241786-383x215.jpg"
-    },
-    {
-      "id": "hbr.org-4c2ac72e384a9b",
-      "title": "Buried in “Time Confetti”",
-      "summary": "New research shows that workers switch between apps an average of 940 times a day.",
-      "url": "https://hbr.org/2026/12/buried-in-time-confetti",
-      "source": "Harvard Business Review",
-      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
-      "category": "Business",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-15T13:25:03+00:00",
-      "accent": "red",
-      "readMinutes": 2,
-      "image": "https://hbr.org/resources/images/article_assets/2025/10/Newsletter_TheInsider_feature-383x215.png"
-    },
-    {
-      "id": "hbr.org-2bba5e8f2c986f",
-      "title": "Grieving a Career You No Longer Have",
-      "summary": "Seven questions to help you make sense of the past and figure out what’s next.",
-      "url": "https://hbr.org/2026/12/grieving-a-career-you-no-longer-have",
-      "source": "Harvard Business Review",
-      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
-      "category": "Business",
-      "tags": [
-        "Business"
-      ],
-      "published": "2026-12-15T13:05:01+00:00",
-      "accent": "red",
-      "readMinutes": 2,
-      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_15_672151471-383x215.jpg"
     },
     {
       "id": "hbr.org-543bb7a2f8b01b",
@@ -319,38 +563,6 @@
       "image": "https://hbr.org/resources/images/podcasts/1400-hbr-ideacast-lg-3.jpg"
     },
     {
-      "id": "huggingface.co-1c1029e3ac6adc",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "summary": "Today we're releasing Diffusers.js, a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels. There's no server and no API key, meaning none of your prompts or generations leave your…",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "category": "AI & ML",
-      "tags": [
-        "AI & ML"
-      ],
-      "published": "2026-12-15T00:00:00+00:00",
-      "accent": "violet",
-      "readMinutes": 2,
-      "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png"
-    },
-    {
-      "id": "huggingface.co-a914997cff1f97",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "summary": "On October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters is still too much for microcontrollers, wearables, toys, cars, browsers and older phones. Today we open-source three much smaller English models, down to an 11.5 MB download, more than 5x smaller.",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "category": "AI & ML",
-      "tags": [
-        "AI & ML"
-      ],
-      "published": "2026-12-15T00:00:00+00:00",
-      "accent": "violet",
-      "readMinutes": 2,
-      "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png"
-    },
-    {
       "id": "www.microsoft.com-263a017c80a568",
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
       "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI…",
@@ -366,152 +578,6 @@
       "accent": "cyan",
       "readMinutes": 2,
       "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/FIG1_FoolsGold_MSR-BLG.jpg"
-    },
-    {
-      "id": "hbr.org-6a26d1437caede",
-      "title": "Is Fear Undermining Your AI Transformation?",
-      "summary": "An HBR Executive Live conversation with HBS professor Amy C. Edmondson.",
-      "url": "https://hbr.org/2026/12/is-fear-undermining-your-ai-transformation",
-      "source": "Harvard Business Review",
-      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
-      "category": "Business",
-      "tags": [
-        "Business"
-      ],
-      "published": "2026-12-14T13:25:34+00:00",
-      "accent": "red",
-      "readMinutes": 2,
-      "image": "https://hbr.org/resources/images/article_assets/2026/12/27ac6f4c-f8fa-4faa-a52b-53ef39a5c2b9-383x215.jpg"
-    },
-    {
-      "id": "hbr.org-e17129ffffe99b",
-      "title": "When AI Is (and Isn’t) the Right Tool for Understanding Employee Feedback",
-      "summary": "Asking AI to summarize employee concerns sets HR leaders up to misinterpret important data.",
-      "url": "https://hbr.org/2026/12/when-ai-is-and-isnt-the-right-tool-for-understanding-employee-feedback",
-      "source": "Harvard Business Review",
-      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
-      "category": "Business",
-      "tags": [
-        "Business"
-      ],
-      "published": "2026-12-14T13:15:25+00:00",
-      "accent": "red",
-      "readMinutes": 2,
-      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_14_MayaNguyen-383x215.png"
-    },
-    {
-      "id": "hbr.org-d9958a415b7c0a",
-      "title": "How CEOs Can Tell They’re Losing the Board’s Confidence",
-      "summary": "Boards rarely turn against a leader overnight. Understanding how directors’ confidence erodes can help leaders recognize the warning signs.",
-      "url": "https://hbr.org/2026/12/how-ceos-can-tell-theyre-losing-the-boards-confidence",
-      "source": "Harvard Business Review",
-      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
-      "category": "Business",
-      "tags": [
-        "Business"
-      ],
-      "published": "2026-12-14T13:05:31+00:00",
-      "accent": "red",
-      "readMinutes": 2,
-      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_14_2155355566_feature-383x215.jpg"
-    },
-    {
-      "id": "arxiv.org-5f3bbff17d39ff",
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect…",
-      "url": "https://arxiv.org/abs/2612.15599",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Generative AI",
-        "Research"
-      ],
-      "published": "2026-12-11T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-8b483920e32714",
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural…",
-      "url": "https://arxiv.org/abs/2612.15625",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-11T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-2c61b796a68c97",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into…",
-      "url": "https://arxiv.org/abs/2612.15631",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-11T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-0c6b7b7f8fa610",
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Propositional logic strategies have been shown to be effective in solving these problems, particularly for highly constrained instances.…",
-      "url": "https://arxiv.org/abs/2612.15677",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-11T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-099f8dfab73748",
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are…",
-      "url": "https://arxiv.org/abs/2612.15697",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-11T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-e4d6dbef879b63",
-      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplinary panel of 12 study authors, chaired by Michael…",
-      "url": "https://arxiv.org/abs/2612.15820",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Generative AI",
-        "Research"
-      ],
-      "published": "2026-12-11T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
     },
     {
       "id": "www.microsoft.com-fc2ed65c0ac1b7",
@@ -532,54 +598,6 @@
       "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/NeurIPS26-1200x200-1_UPDATED_FIG1.jpg"
     },
     {
-      "id": "huggingface.co-51f2b3cffcab07",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "summary": "Part 2 of a blog series on how to build Agent Swarms from scratch. Read part 1.",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "category": "AI & ML",
-      "tags": [
-        "AI & ML"
-      ],
-      "published": "2026-12-11T00:00:00+00:00",
-      "accent": "violet",
-      "readMinutes": 2,
-      "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png"
-    },
-    {
-      "id": "blog.google-d6611e3edd57f2",
-      "title": "New updates to SynthID Detector",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "category": "AI & ML",
-      "tags": [
-        "AI & ML"
-      ],
-      "published": "2026-12-10T17:00:00+00:00",
-      "accent": "blue",
-      "readMinutes": 2,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "blog.google-6f49eb95de1136",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "category": "AI & ML",
-      "tags": [
-        "AI & ML"
-      ],
-      "published": "2026-12-10T17:00:00+00:00",
-      "accent": "blue",
-      "readMinutes": 2,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"
-    },
-    {
       "id": "hbr.org-1863e831d28aec",
       "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
       "summary": "In this special bonus episode, recorded live at HBR’s Innovation Summit, Mike Peng, CEO of IDEO, talks with Adi Ignatius about how leaders anticipate change, how they empower experimentation, and how they nurture the beliefs and behaviors that drive innovation. The November 12 Innovation Summit brought together business leaders and leading thinkers to…",
@@ -591,22 +609,6 @@
         "Business"
       ],
       "published": "2026-12-10T11:03:51+00:00",
-      "accent": "gold",
-      "readMinutes": 2,
-      "image": "https://hbr.org/resources/images/podcasts/1400-hbr-ideacast-lg-3.jpg"
-    },
-    {
-      "id": "hbr.org-21479d137fb495",
-      "title": "TSMC Founder Morris Chang on Building a Company the World Depends On",
-      "summary": "There are companies that make your life easier, ones that you rely on at work and at home, and others that feel essential in our everyday lives. And then . . . there’s Taiwan Semiconductor. TSMC is often referred to as the most important company in the world. The globe’s largest semiconductor maker, it’s estimated to produce more than 90% of the advanced…",
-      "url": "https://hbr.org/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on",
-      "source": "HBR IdeaCast",
-      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness/ideacast",
-      "category": "Podcast",
-      "tags": [
-        "Podcast"
-      ],
-      "published": "2026-12-08T11:04:25+00:00",
       "accent": "gold",
       "readMinutes": 2,
       "image": "https://hbr.org/resources/images/podcasts/1400-hbr-ideacast-lg-3.jpg"
