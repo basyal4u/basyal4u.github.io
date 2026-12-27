@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:44:41.405375+00:00",
+  "generatedAt": "2026-12-27T17:22:36.945732+00:00",
   "cadence": "Every 48 hours",
   "method": "Publisher feeds and public article excerpts; summaries link to original sources.",
   "sources": [
@@ -35,8 +35,9 @@
     },
     {
       "source": "arXiv AI",
-      "status": "ok",
-      "items": 6
+      "status": "cached",
+      "items": 6,
+      "detail": "Feed returned no usable stories"
     },
     {
       "source": "HBR IdeaCast",
@@ -45,6 +46,55 @@
     }
   ],
   "items": [
+    {
+      "id": "techcrunch.com-1088c21ad7967c",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "Industry",
+      "tags": [
+        "Industry"
+      ],
+      "published": "2026-12-26T21:30:32+00:00",
+      "accent": "green",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "techcrunch.com-a2c63a5590a1aa",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "Industry",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-26T18:25:12+00:00",
+      "accent": "green",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "techcrunch.com-a8120882957d17",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "Industry",
+      "tags": [
+        "Responsible AI",
+        "Research"
+      ],
+      "published": "2026-12-25T23:25:29+00:00",
+      "accent": "green",
+      "readMinutes": 2,
+      "image": ""
+    },
     {
       "id": "arxiv.org-7cb98c2562b7eb",
       "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
@@ -223,54 +273,6 @@
       "accent": "red",
       "readMinutes": 2,
       "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_18_2207413202-383x215.jpg"
-    },
-    {
-      "id": "techcrunch.com-afb5de3acfc742",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "category": "Industry",
-      "tags": [
-        "Responsible AI"
-      ],
-      "published": "2026-12-23T22:19:38+00:00",
-      "accent": "green",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "techcrunch.com-cd2da7871ea33d",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "category": "Industry",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-23T18:51:10+00:00",
-      "accent": "green",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "techcrunch.com-f5c85fb931b065",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "category": "Industry",
-      "tags": [
-        "Industry"
-      ],
-      "published": "2026-12-23T18:12:10+00:00",
-      "accent": "green",
-      "readMinutes": 2,
-      "image": ""
     },
     {
       "id": "hbr.org-94885dbda76ffe",
