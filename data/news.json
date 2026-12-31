@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:49:58.285659+00:00",
+  "generatedAt": "2026-12-31T18:44:39.839481+00:00",
   "cadence": "Every 48 hours",
   "method": "Publisher feeds and public article excerpts; summaries link to original sources.",
   "sources": [
@@ -46,6 +46,232 @@
   ],
   "items": [
     {
+      "id": "techcrunch.com-787488f77b6ecc",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "Industry",
+      "tags": [
+        "Industry"
+      ],
+      "published": "2026-12-31T18:30:00+00:00",
+      "accent": "green",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "hbr.org-b60038b30ab79b",
+      "title": "7 Things to Stop Doing in 2027",
+      "summary": "The practices that will hinder your company’s innovation, agility, and growth.",
+      "url": "https://hbr.org/2026/12/7-things-to-stop-doing-in-2027",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
+      "tags": [
+        "Business"
+      ],
+      "published": "2026-12-31T13:05:38+00:00",
+      "accent": "red",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec27_23_992091566-383x215.jpg"
+    },
+    {
+      "id": "arxiv.org-a800c9458c87af",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "summary": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material…",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-31T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-01594d8d1629b0",
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "summary": "arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning. By combining the relative-score structure of the…",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-31T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-6b02abdb4e31da",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "summary": "arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and…",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "LLM",
+        "Business",
+        "Research"
+      ],
+      "published": "2026-12-31T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-e5719ee20c9a8b",
+      "title": "Machine Studying",
+      "summary": "arXiv:2612.47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such…",
+      "url": "https://arxiv.org/abs/2612.47254",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-31T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-bfc94a9b112fdf",
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "summary": "arXiv:2612.47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. First, useful progress can become fragmented across lineages: a population may accumulate complementary discoveries that are not jointly…",
+      "url": "https://arxiv.org/abs/2612.47265",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "Research"
+      ],
+      "published": "2026-12-31T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "arxiv.org-8d564813815c5e",
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "summary": "arXiv:2612.47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace…",
+      "url": "https://arxiv.org/abs/2612.47277",
+      "source": "arXiv AI",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "category": "Research",
+      "tags": [
+        "LLM"
+      ],
+      "published": "2026-12-31T05:00:00+00:00",
+      "accent": "navy",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "techcrunch.com-d790ec403df2c2",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "Industry",
+      "tags": [
+        "Industry"
+      ],
+      "published": "2026-12-30T15:27:00+00:00",
+      "accent": "green",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "hbr.org-ac50c5d41abc05",
+      "title": "The 10 Most Popular HBR Articles of December 2026",
+      "summary": "Top reads on building risk tolerance, clarifying corporate strategy, managing workplace interruptions, and more.",
+      "url": "https://hbr.org/2026/12/the-10-most-popular-hbr-articles-of-december-2026",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
+      "tags": [
+        "Business"
+      ],
+      "published": "2026-12-30T13:15:05+00:00",
+      "accent": "red",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_17_2302411411-383x215.jpg"
+    },
+    {
+      "id": "hbr.org-a4fa51cd2123c8",
+      "title": "A Year of “Life’s Work” Interviews",
+      "summary": "What we learned from Dionne Warwick, Jet Li, José Andrés, and others in 2026.",
+      "url": "https://hbr.org/2026/12/a-year-of-lifes-work-interviews",
+      "source": "Harvard Business Review",
+      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
+      "category": "Business",
+      "tags": [
+        "Business"
+      ],
+      "published": "2026-12-30T13:05:18+00:00",
+      "accent": "red",
+      "readMinutes": 2,
+      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_18_2219477750-383x215.jpg"
+    },
+    {
+      "id": "techcrunch.com-fe00794231f422",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "Industry",
+      "tags": [
+        "Industry"
+      ],
+      "published": "2026-12-30T00:02:26+00:00",
+      "accent": "green",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "techcrunch.com-64ebc72ed8fedc",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "Industry",
+      "tags": [
+        "Information Systems"
+      ],
+      "published": "2026-12-29T23:23:56+00:00",
+      "accent": "green",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
+      "id": "techcrunch.com-9228559bb9654a",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "category": "Industry",
+      "tags": [
+        "Business"
+      ],
+      "published": "2026-12-29T20:15:00+00:00",
+      "accent": "green",
+      "readMinutes": 2,
+      "image": ""
+    },
+    {
       "id": "techcrunch.com-7bb400675315a8",
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
@@ -57,22 +283,6 @@
         "Industry"
       ],
       "published": "2026-12-29T16:05:00+00:00",
-      "accent": "green",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "techcrunch.com-bb7cf6f444d239",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "category": "Industry",
-      "tags": [
-        "Industry"
-      ],
-      "published": "2026-12-29T15:45:00+00:00",
       "accent": "green",
       "readMinutes": 2,
       "image": ""
@@ -142,150 +352,6 @@
       "image": "https://hbr.org/resources/images/podcasts/1400-hbr-ideacast-lg-3.jpg"
     },
     {
-      "id": "arxiv.org-e6c2de5bd1b236",
-      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-      "summary": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations…",
-      "url": "https://arxiv.org/abs/2612.41482",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "LLM"
-      ],
-      "published": "2026-12-29T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-792fc088c9bd8c",
-      "title": "Penelope Chess: Two Paths to Victory",
-      "summary": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmate, a…",
-      "url": "https://arxiv.org/abs/2612.41516",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-29T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-c1ff53bb4874d4",
-      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK…",
-      "summary": "arXiv:2612.41536v1 Announce Type: new Abstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere. We obtain exact rational Gram matrices…",
-      "url": "https://arxiv.org/abs/2612.41536",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-29T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-0d36e3f97662b1",
-      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
-      "summary": "arXiv:2612.41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However, discovering Yoga information and personalizing it to…",
-      "url": "https://arxiv.org/abs/2612.41541",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-29T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-6f8d34156f9501",
-      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
-      "summary": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensemble…",
-      "url": "https://arxiv.org/abs/2612.41563",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "LLM"
-      ],
-      "published": "2026-12-29T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "arxiv.org-f7892b0cf3915a",
-      "title": "A Tractable Circuit Zoo",
-      "summary": "arXiv:2612.41599v1 Announce Type: new Abstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation languages and powerful techniques for their analysis, but…",
-      "url": "https://arxiv.org/abs/2612.41599",
-      "source": "arXiv AI",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "category": "Research",
-      "tags": [
-        "Research"
-      ],
-      "published": "2026-12-29T05:00:00+00:00",
-      "accent": "navy",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "techcrunch.com-a5afb46d3620af",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "category": "Industry",
-      "tags": [
-        "Information Systems"
-      ],
-      "published": "2026-12-28T22:30:28+00:00",
-      "accent": "green",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "techcrunch.com-89a3a6fec92336",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "category": "Industry",
-      "tags": [
-        "Industry"
-      ],
-      "published": "2026-12-28T21:27:00+00:00",
-      "accent": "green",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "techcrunch.com-c7432ebaf23457",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "category": "Industry",
-      "tags": [
-        "Industry"
-      ],
-      "published": "2026-12-28T20:33:01+00:00",
-      "accent": "green",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
       "id": "blog.google-4489be778a72fa",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
@@ -332,70 +398,6 @@
       "accent": "red",
       "readMinutes": 2,
       "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_17_MiguelPorlan-383x215.jpg"
-    },
-    {
-      "id": "techcrunch.com-9c96e181c4914d",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "category": "Industry",
-      "tags": [
-        "Industry"
-      ],
-      "published": "2026-12-27T22:15:00+00:00",
-      "accent": "green",
-      "readMinutes": 2,
-      "image": ""
-    },
-    {
-      "id": "hbr.org-a0aca9b98e2708",
-      "title": "When Hedging Makes Marketing Language More Persuasive",
-      "summary": "Based on an analysis of 4.7 million Amazon reviews.",
-      "url": "https://hbr.org/2026/12/when-hedging-makes-marketing-language-more-persuasive",
-      "source": "Harvard Business Review",
-      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
-      "category": "Business",
-      "tags": [
-        "Business"
-      ],
-      "published": "2026-12-24T13:15:24+00:00",
-      "accent": "red",
-      "readMinutes": 2,
-      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_18_107789260-383x215.jpg"
-    },
-    {
-      "id": "hbr.org-f5350d739564c7",
-      "title": "The 10 Most Popular HBR Articles of 2026",
-      "summary": "A look back at what mattered most to business leaders this year.",
-      "url": "https://hbr.org/2026/12/the-10-most-popular-hbr-articles-of-2026",
-      "source": "Harvard Business Review",
-      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
-      "category": "Business",
-      "tags": [
-        "Business"
-      ],
-      "published": "2026-12-24T13:05:54+00:00",
-      "accent": "red",
-      "readMinutes": 2,
-      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_18_2207413202-383x215.jpg"
-    },
-    {
-      "id": "hbr.org-94885dbda76ffe",
-      "title": "The B2B Acquisition Tactics Fraying Customer Trust",
-      "summary": "Stop sending sales pitches to existing customers. Start helping them solve their post-purchase challenges instead.",
-      "url": "https://hbr.org/2026/12/the-b2b-acquisition-tactics-fraying-customer-trust",
-      "source": "Harvard Business Review",
-      "sourceUrl": "https://feeds.feedburner.com/harvardbusiness",
-      "category": "Business",
-      "tags": [
-        "Business"
-      ],
-      "published": "2026-12-23T13:25:14+00:00",
-      "accent": "red",
-      "readMinutes": 2,
-      "image": "https://hbr.org/resources/images/article_assets/2026/12/Dec26_18_144844344-383x215.jpg"
     },
     {
       "id": "hbr.org-0e0b807050d45b",
