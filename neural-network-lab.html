@@ -785,7 +785,7 @@
       }
     </style>
   <link rel="canonical" href="https://gangabasyal.com/neural-network-lab"></head>
-  <body><div class="container" style="padding-top:16px"><div class="notice"><strong>Public practice demonstration.</strong> Use a made-up practice alias only. Do not enter real student IDs, email addresses, surnames, or upload identifiable course work here. Official graded coursework and reports are available in <a href="https://labs.gangabasyal.com/">Teaching Labs</a>.</div></div>
+  <body><div style="max-width:1150px;margin:12px auto;padding:0 16px"><div style="background:#edf5ff;color:#17365d;border:1px solid #b8d1ef;border-radius:10px;padding:12px 16px;font-family:system-ui,sans-serif"><strong>Public practice demonstration.</strong> Use a made-up practice alias only. Do not enter real student IDs, email addresses, surnames, or upload identifiable course work here. Official graded coursework and reports are available in <a href="https://labs.gangabasyal.com/">Teaching Labs</a>.</div></div>
     <section class="hero">
       <div class="wrap">
         <div class="crumb">
@@ -1779,7 +1779,7 @@
         function activateVersion(restore = false) {
           course = $("courseName").value.trim();
           lastName = $("lastName").value.trim();
-          if (!course || !lastName) {
+          if (!course || !/^[A-Za-z][A-Za-z0-9 _-]{1,39}$/.test(lastName)) {
             $("identityError").textContent =
               "Enter both the course name and a made-up practice alias.";
             return false;
