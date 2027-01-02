@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "metrics": {
     "citations": 324,
     "hIndex": 10,
@@ -256,6 +256,21 @@
       "citation": "Basyal, G. P., Zeng, D., Bishop, D., & Rimal, B. P. (2021). Comparative study of CNN models for brain tumor classification: Computational efficiency versus accuracy. AMCIS 2021 Proceedings."
     },
     {
+      "id": "discovered-97beb5a43dd63ac8",
+      "title": "Moderating effects of retail operations and hard-sell sales techniques on salesperson's interpersonal skills and customer repurchase intention",
+      "authors": "Prathamesh Muzumdar; Ganga Prasad Basyal; Piyush Vyas",
+      "year": 2021,
+      "type": "Preprint",
+      "venue": "arXiv:2103.00054",
+      "url": "https://arxiv.org/abs/2103.00054",
+      "openAccess": true,
+      "topics": [],
+      "tldr": "Bibliographic metadata from arXiv. Follow the source link for details.",
+      "citation": "Prathamesh Muzumdar; Ganga Prasad Basyal; Piyush Vyas (2021). Moderating effects of retail operations and hard-sell sales techniques on salesperson's interpersonal skills and customer repurchase intention. arXiv:2103.00054. https://arxiv.org/abs/2103.00054",
+      "source": "arXiv",
+      "doi": "10.48550/arXiv.2103.00054"
+    },
+    {
       "id": "nlp-healthcare-2020",
       "year": 2020,
       "type": "Conference",
@@ -371,7 +386,7 @@
     "checkedAt": "2027-01-02",
     "sources": {
       "Crossref": "checked",
-      "arXiv": "unavailable",
+      "arXiv": "checked",
       "DSU Beadle Scholar": "checked",
       "AIS eLibrary": "checked",
       "DSU News": "checked"
