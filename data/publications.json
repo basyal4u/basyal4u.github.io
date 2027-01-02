@@ -364,5 +364,15 @@
       "source": "Dakota State University",
       "summary": "Announces his appointment to the College of Business and Information Systems."
     }
-  ]
+  ],
+  "discovery": {
+    "checkedAt": "2027-01-02",
+    "sources": {
+      "Crossref": "checked",
+      "arXiv": "unavailable",
+      "DSU Beadle Scholar": "unavailable",
+      "AIS eLibrary": "unavailable",
+      "DSU News": "unavailable"
+    }
+  }
 }
