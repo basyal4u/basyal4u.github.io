@@ -3,7 +3,7 @@
 const state={items:[],filter:'All',query:'',sort:'newest'};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-const safeUrl=value=>{try{const u=new URL(value,location.href);return /^https?:$/.test(u.protocol)?u.href:'#';}catch{return '#';}};
+const safeUrl=value=>{try{if(typeof value!=='string'||!value.trim())return '#';const u=new URL(value,location.href);return /^https?:$/.test(u.protocol)?u.href:'#';}catch{return '#';}};
 function visible(){let rows=state.items.filter(x=>{const f=state.filter==='All'||x.type===state.filter||(state.filter==='Open Access'&&x.openAccess);const hay=`${x.title} ${x.authors} ${x.venue} ${(x.topics||[]).join(' ')} ${x.year}`.toLowerCase();return f&&hay.includes(state.query.toLowerCase());});return rows.sort((a,b)=>state.sort==='oldest'?a.year-b.year:state.sort==='title'?a.title.localeCompare(b.title):b.year-a.year);}
 function render(){
  const rows=visible();$('#pubCount').textContent=rows.length;$('#pubEmpty').hidden=rows.length>0;
@@ -25,10 +25,10 @@ function renderDashboard(data){
  const years={};data.items.forEach(x=>years[x.year]=(years[x.year]||0)+1);const max=Math.max(...Object.values(years));$('#yearBars').innerHTML=Object.entries(years).sort((a,b)=>a[0]-b[0]).map(([year,count])=>`<div><i style="height:${12+count/max*50}px"></i><b>${count}</b><span>${String(year).slice(2)}</span></div>`).join('');
  const buckets={'AI / ML / DL':['Machine Learning','Deep Learning','Transfer Learning','CNN','NLP','Sentiment Analysis'],'Information Systems':['Information Systems','Cloud Computing','Docker','Knowledge Management'],'Business & Society':['Business Analytics','Crowdfunding','Retail','Sales','Customer Behavior','Econometrics','STEM Policy','Predictive Analytics','Student Retention'],'Healthcare':['Healthcare','Medical Imaging','Student Mental Health']};const counts={};for(const [name,tags] of Object.entries(buckets))counts[name]=data.items.filter(x=>x.topics?.some(t=>tags.includes(t))).length;const total=Math.max(...Object.values(counts));$('#topicMap').innerHTML=Object.entries(counts).map(([name,count])=>`<div><span>${name}</span><i><b style="width:${count/total*100}%"></b></i><strong>${count}</strong></div>`).join('');
 }
-function bibtex(x){const key=(x.authors.split(';')[0].split(' ').slice(-1)[0]+x.year+x.title.split(/\s+/).slice(0,2).join('')).replace(/\W/g,'');const type=x.type==='Journal'?'article':x.type==='Dissertation'?'phdthesis':'inproceedings';return `@${type}{${key},\n  title={${x.title}},\n  author={${x.authors.replaceAll(';',' and')}},\n  year={${x.year}},\n  booktitle={${x.venue}}${x.doi?`,\n  doi={${x.doi}}`:''},\n  url={${x.url}}\n}`;}
+function bibtex(x){const key=(x.authors.split(';')[0].split(' ').slice(-1)[0]+x.year+x.title.split(/\s+/).slice(0,2).join('')).replace(/\W/g,'');const type=x.type==='Journal'?'article':x.type==='Dissertation'?'phdthesis':x.type==='Preprint'?'misc':'inproceedings';const venue=x.type==='Journal'?'journal':x.type==='Dissertation'?'school':x.type==='Preprint'?'howpublished':'booktitle';return `@${type}{${key},\n  title={${x.title}},\n  author={${x.authors.replaceAll(';',' and')}},\n  year={${x.year}},\n  ${venue}={${x.venue}}${x.doi?`,\n  doi={${x.doi}}`:''},\n  url={${x.url}}\n}`;}
 async function init(){
- try{const response=await fetch('data/publications.json');const data=await response.json();state.items=data.items;renderDashboard(data);render();}
- catch{$('#pubList').innerHTML='<div class="notice">The bibliography could not load. Please refresh the page.</div>';}
+ try{const response=await fetch('data/publications.json');if(!response.ok)throw new Error();const data=await response.json();if(!Array.isArray(data.items)||!data.items.length)throw new Error();state.items=data.items;renderDashboard(data);render();$('#pubLoading').textContent='';}
+ catch{$('#pubLoading').textContent='· Static bibliography; filters unavailable';return;}
  document.querySelectorAll('[data-filter]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===btn));state.filter=btn.dataset.filter;render();}));
  $('#pubSearch').addEventListener('input',e=>{state.query=e.target.value.trim();render();});$('#pubSort').addEventListener('change',e=>{state.sort=e.target.value;render();});
  $('#copyBibliography').addEventListener('click',()=>copyText(visible().map(x=>x.citation).join('\n\n')));

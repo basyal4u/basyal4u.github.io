@@ -1,6 +1,6 @@
 # Ganga Prasad Basyal — Academic Website
 
-World-class static academic website and interactive AI teaching lab, designed for **GitHub Pages** and future use with **gangabasyal.com**.
+World-class static academic website and interactive AI teaching lab, designed for **GitHub Pages** and production at **gangabasyal.com**.
 
 ## Recommended GitHub repository
 Create a public repository named:
@@ -9,8 +9,8 @@ Create a public repository named:
 
 Then upload the contents of this folder to the repository root and enable GitHub Pages from the `main` branch. The site will be available at `https://basyal4u.github.io/`.
 
-## Custom domain later
-When `gangabasyal.com` is purchased:
+## Custom domain (already live)
+For maintenance, keep the existing production domain and DNS unchanged. Historical initial setup:
 1. Add the domain in GitHub repository **Settings → Pages → Custom domain**.
 2. Follow GitHub's DNS instructions at the registrar.
 3. GitHub will create/use a `CNAME` file.
@@ -24,7 +24,7 @@ Do not add a live `CNAME` file before purchasing/configuring the domain.
 - Research — current + future projects with join-research links
 - Publications — 14-work dashboard, hover TL;DRs, APA bibliography, and BibTeX export
 - Teaching — BADM-201 hub
-- AI Lab — six BADM-201 browser-based assignments plus a private readiness checker
+- AI Lab — public practice simulations and a local sample readiness checker; official coursework is in Teaching Labs
 - Advanced AI Lab Studio — ten future-course modules, including authorship calibration and LLM sampling
 - Students & Projects — mentoring + approved showcase workflow
 - Professional — awards, membership, service, skills, industry
@@ -51,7 +51,7 @@ Edit `data/projects.json`. Research cards update automatically.
 - The old CV had obsolete ABD language and a BHSU email. The website uses the completed 2025 PhD and DSU role.
 - Google Scholar snapshot on the site: **279 citations, h-index 9, i10-index 8 (August 2026)**. Keep the date whenever metrics are updated.
 - The two BHSU undergraduate research mentee records were not reliably discoverable during build. The Student page includes a clearly labeled verification-pending placeholder instead of inventing names or titles.
-- The 2026 publication listed by Google Scholar is marked for bibliographic verification before formal CV use.
+- Verify new publication records and current citation figures before publishing updates.
 
 ## Technical notes
 - Pure HTML/CSS/JavaScript; no build step.

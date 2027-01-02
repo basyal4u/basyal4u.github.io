@@ -784,8 +784,8 @@
         }
       }
     </style>
-  </head>
-  <body>
+  <link rel="canonical" href="https://gangabasyal.com/neural-network-lab"></head>
+  <body><div class="container" style="padding-top:16px"><div class="notice"><strong>Public practice demonstration.</strong> Use a made-up practice alias only. Do not enter real student IDs, email addresses, surnames, or upload identifiable course work here. Official graded coursework and reports are available in <a href="https://labs.gangabasyal.com/">Teaching Labs</a>.</div></div>
     <section class="hero">
       <div class="wrap">
         <div class="crumb">
@@ -869,7 +869,7 @@
             <h2>Create your assigned scenario</h2>
             <p>
               Enter the course name exactly as your instructor provides it and
-              your last name. The same entries always recreate the same version;
+              a made-up practice alias. The same entries always recreate the same version;
               different entries produce different scenario details and numbers.
             </p>
             <div class="identity-fields">
@@ -879,10 +879,10 @@
                   id="courseName"
                   placeholder="Example: BADM-201" /></label
               ><label
-                >Student last name<input
+                >Practice alias<input
                   type="text"
                   id="lastName"
-                  placeholder="Example: Johnson"
+                  placeholder="Example: Demo-A"
               /></label>
             </div>
             <div class="identity-action">
@@ -954,7 +954,7 @@
             <div class="walk-number">1</div>
             <h3>Create your version</h3>
             <p>
-              Enter the course name and your last name. Record the version code
+              Enter the course name and a made-up practice alias. Record the version code
               shown with your assigned business case.
             </p>
             <button class="btn" data-go="studentSetup">Go to setup</button>
@@ -1781,7 +1781,7 @@
           lastName = $("lastName").value.trim();
           if (!course || !lastName) {
             $("identityError").textContent =
-              "Enter both the course name and your last name.";
+              "Enter both the course name and a made-up practice alias.";
             return false;
           }
           $("identityError").textContent = "";
@@ -2167,7 +2167,7 @@
           document
             .querySelectorAll("[data-note]")
             .forEach((t) => (notes[t.dataset.note] = t.value));
-          return `BADM-201 · Neural Network Lab\nCourse: ${course || "[not entered]"}\nStudent last name: ${lastName || "[not entered]"}\nVersion code: ${versionId || "[not created]"}\nAssigned scenario: ${scenario?.title || "[not created]"}\nBusiness objective: ${scenario?.objective || "[not created]"}\n\nRECORDED RUNS\n${runs.map((r, i) => `${i + 1}. ${r.label} | inputs=${r.inputs.join("/")} | η=${r.lr} | threshold=${r.th} | prediction=${r.prob} | loss=${r.loss} | epoch=${r.epoch} | ${r.mode}`).join("\n") || "No runs recorded"}\n\nOBSERVATIONS\nSlow learning rate: ${notes.slow || "[blank]"}\nHigh learning rate: ${notes.fast || "[blank]"}\nDecision threshold: ${notes.threshold || "[blank]"}\nBackpropagation: ${notes.backprop || "[blank]"}\nTraining vs inference: ${notes.inference || "[blank]"}\nManager explanation: ${notes.manager || "[blank]"}`;
+          return `BADM-201 · Neural Network Lab\nCourse: ${course || "[not entered]"}\nPractice alias: ${lastName || "[not entered]"}\nVersion code: ${versionId || "[not created]"}\nAssigned scenario: ${scenario?.title || "[not created]"}\nBusiness objective: ${scenario?.objective || "[not created]"}\n\nRECORDED RUNS\n${runs.map((r, i) => `${i + 1}. ${r.label} | inputs=${r.inputs.join("/")} | η=${r.lr} | threshold=${r.th} | prediction=${r.prob} | loss=${r.loss} | epoch=${r.epoch} | ${r.mode}`).join("\n") || "No runs recorded"}\n\nOBSERVATIONS\nSlow learning rate: ${notes.slow || "[blank]"}\nHigh learning rate: ${notes.fast || "[blank]"}\nDecision threshold: ${notes.threshold || "[blank]"}\nBackpropagation: ${notes.backprop || "[blank]"}\nTraining vs inference: ${notes.inference || "[blank]"}\nManager explanation: ${notes.manager || "[blank]"}`;
         }
         const qs = [
           [
