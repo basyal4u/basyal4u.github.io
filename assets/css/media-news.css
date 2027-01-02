@@ -1,0 +1,47 @@
+/* Personal news uses the site's existing navy, blue, serif headings and card styling. */
+.media-hero{padding:75px 0 60px;background:radial-gradient(ellipse at 86% 15%,#ddeaff 0,transparent 42%),linear-gradient(135deg,#f6faff,#fff)}
+.media-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,320px);gap:44px;align-items:center}
+.media-hero h1{font-size:clamp(3.1rem,6vw,5.5rem)}
+.media-hero .lead{max-width:680px}
+.media-profile{margin:0;display:flex;align-items:center;justify-content:center;gap:18px;padding:20px;border:1px solid var(--line);border-radius:var(--radius);background:white;box-shadow:0 14px 34px rgba(7,27,51,.08)}
+.media-profile img{width:108px;height:108px;object-fit:cover;border-radius:50%;flex:none}
+.media-profile strong{display:block;font-family:Georgia,serif;font-size:1.15rem;line-height:1.3}
+.media-profile small{display:block;color:var(--muted);margin-top:5px}
+.media-section{padding:54px 0 74px}
+.media-toolbar{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:25px}
+.media-toolbar[hidden]{display:none}
+.media-filters{display:flex;gap:8px;flex-wrap:wrap}
+.media-filters button{font:inherit;cursor:pointer;border:1px solid var(--line);background:white;border-radius:999px;color:var(--ink);padding:8px 14px;font-size:.88rem;font-weight:650}
+.media-filters button.active{background:var(--navy);color:white;border-color:var(--navy)}
+.media-filters button:focus-visible,.media-toolbar input:focus-visible{outline:3px solid #7bb0ff;outline-offset:3px}
+.media-toolbar input{flex:1;min-width:180px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;padding:10px 14px}
+.media-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.media-card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:0 10px 35px rgba(7,27,51,.065)}
+.media-card[hidden]{display:none}
+.media-figure{margin:0;background:#f2f6fb}
+.media-cover{height:clamp(190px,23vw,270px);position:relative;overflow:hidden;background:linear-gradient(130deg,var(--navy),#194779)}
+.media-card[data-category="Student success"] .media-cover{background:linear-gradient(136deg,#0e3b57,#0c7a93)}
+.media-card[data-category="Recognition"] .media-cover{background:linear-gradient(125deg,#293c51,#586e85)}
+.media-art-label{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:25px;color:#fff}
+.media-art-label span{font-size:.78rem;font-weight:700;letter-spacing:.12em;color:#cce6ff}
+.media-art-label strong{font-family:Georgia,serif;font-size:clamp(1.9rem,3vw,2.9rem);line-height:1.1;max-width:90%}
+.media-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#fff}
+.media-cover img.media-contain{object-fit:contain;padding:14px}
+.media-cover img[hidden]{display:none}
+.media-figure figcaption{padding:8px 17px;font-size:.75rem;color:var(--muted);line-height:1.35}
+.media-figure figcaption a{color:#495b71;text-decoration:underline;text-underline-offset:2px}
+.media-card-content{padding:25px 27px 27px}
+.media-meta{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:.82rem}
+.media-meta span{color:var(--blue);font-weight:750}
+.media-venue{color:var(--muted);font-size:.82rem;margin:14px 0 8px}
+.media-card h2{font-size:clamp(1.55rem,2.7vw,2.12rem);line-height:1.15;margin:0 0 15px}
+.media-summary{font-size:1.03rem;color:var(--ink);font-weight:600}
+.media-card-content p{overflow-wrap:anywhere}
+.media-source-note{font-size:.77rem;color:var(--muted);line-height:1.45}
+.media-sources{display:flex;flex-wrap:wrap;gap:8px 14px;padding-top:15px;border-top:1px solid var(--line)}
+.media-sources a{font-weight:650;font-size:.83rem;overflow-wrap:anywhere}
+.media-count{margin:0 0 14px;color:var(--muted);font-size:.9rem}
+.media-footer{padding:32px 0 58px}
+.media-footer p{margin:0}
+@media(max-width:850px){.media-hero-grid{grid-template-columns:1fr;gap:20px}.media-profile{max-width:410px;justify-content:flex-start}.media-grid{grid-template-columns:1fr}.media-cover{height:260px}}
+@media(max-width:480px){.media-hero{padding:45px 0}.media-hero h1{font-size:3rem}.media-cover{height:205px}.media-card-content{padding:20px}.media-toolbar input{width:100%;min-width:0}.media-profile img{width:82px;height:82px}.media-grid{gap:17px}}

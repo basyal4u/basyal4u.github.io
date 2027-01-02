@@ -2,10 +2,25 @@
  const page=location.pathname.replace(/\.html$/,'').replace(/\/$/,'')||'/index';
  const isAdmin=page==='/admin'||page.startsWith('/admin/');
  const base=isAdmin?'../':'';
- const nav=`<header class="site-header"><div class="container nav-wrap"><a class="brand" href="${base}index.html">Ganga Prasad <span>Basyal, PhD</span></a><button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav-links"><a class="nav-labs" href="${base}teaching.html#student-access">Labs</a><a href="${base}about.html">About</a><a href="${base}research.html">Research &amp; Publications</a><a href="${base}teaching.html">Teaching</a><a href="${base}professional.html">Professional</a><a href="${base}news.html">News</a><a href="${base}contact.html">Contact</a></nav></div></header>`;
+ const nav=`<header class="site-header"><div class="container nav-wrap"><a class="brand" href="${base}index.html">Ganga Prasad <span>Basyal, PhD</span></a><button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button><nav class="nav-links"><a class="nav-labs" href="${base}teaching.html#student-access">Labs</a><a href="${base}about.html">About</a><a href="${base}research.html">Research &amp; Publications</a><a href="${base}teaching.html">Teaching</a><a href="${base}professional.html">My News</a><a href="${base}news.html">Student Signal</a><a href="${base}contact.html">Contact</a></nav></div></header>`;
  const foot=`<footer class="site-footer"><div class="container footer-grid"><div><strong>Ganga Prasad Basyal, PhD</strong><div>Assistant Professor of Information Systems · Dakota State University</div></div><div class="small">© ${new Date().getFullYear()} Ganga Prasad Basyal</div></div></footer>`;
  document.querySelectorAll('[data-site-nav]').forEach(x=>x.innerHTML=nav);document.querySelectorAll('[data-site-footer]').forEach(x=>x.innerHTML=foot);
  document.querySelectorAll('.nav-links a').forEach(a=>{const u=new URL(a.href);if(u.pathname.replace(/\.html$/,'')===page&&(!u.hash||u.hash===location.hash))a.setAttribute('aria-current','page')});
+
+ // One public, manually verified snapshot supplies all metric displays.
+ if(document.querySelector('[data-scholar-metric]')){
+   const labels={citations:'Google Scholar citations',researchCitations:'citations',hIndex:'h-index',i10Index:'i10-index'};
+   fetch(base+'data/publications.json?v=20270101-v22',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('metrics');return r.json()}).then(data=>{
+     const metric=data.metrics;
+     if(!metric||!['citations','hIndex','i10Index'].every(k=>Number.isInteger(metric[k])&&metric[k]>=0)||typeof metric.verifiedAt!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(metric.verifiedAt))return;
+     const date=new Date(metric.verifiedAt+'T12:00:00Z');
+     const short=new Intl.DateTimeFormat('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}).format(date);
+     const long=new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(date);
+     document.querySelectorAll('[data-scholar-metric]').forEach(x=>{const k=x.dataset.scholarMetric;if(Object.hasOwn(metric,k))x.textContent=String(metric[k]);});
+     document.querySelectorAll('[data-scholar-label]').forEach(x=>{const label=labels[x.dataset.scholarLabel];if(label)x.textContent=label+' · '+short;});
+     document.querySelectorAll('[data-scholar-date]').forEach(x=>x.textContent=long);
+   }).catch(()=>{/* retain the readable, verified static snapshot */});
+ }
  const t=document.querySelector('.nav-toggle'),n=document.querySelector('.nav-links'); if(t&&n)t.onclick=()=>{const open=n.classList.toggle('open');t.setAttribute('aria-expanded',String(open));};
  if(!isAdmin){
    const tutorialHref='neural-network-tutorial.html';

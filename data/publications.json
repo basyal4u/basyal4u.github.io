@@ -1,10 +1,12 @@
 {
   "updated": "2027-01-01",
   "metrics": {
-    "citations": 279,
-    "hIndex": 9,
-    "i10Index": 8,
-    "snapshot": "August 2026"
+    "citations": 324,
+    "hIndex": 10,
+    "i10Index": 10,
+    "snapshot": "January 1, 2027",
+    "verifiedAt": "2027-01-01",
+    "source": "Google Scholar profile, manually verified"
   },
   "profiles": [
     {

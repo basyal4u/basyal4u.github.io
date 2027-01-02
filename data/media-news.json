@@ -1,0 +1,187 @@
+{
+  "items": [
+    {
+      "id": "neba-2026",
+      "date": "2026-10-23",
+      "dateLabel": "October 23, 2026",
+      "category": "Conferences",
+      "venue": "Great Plains Economics and Business Conference · Lincoln, Nebraska",
+      "title": "Bringing the economics of AI trust and verification into the research conversation",
+      "summary": "Professor Basyal’s faculty research update examines the costs and consequences of verifying AI-generated security claims, connected with the Nebraska Economics and Business Association’s Great Plains conference.",
+      "body": "“When AI Invents Security Threats: The Economics of Trust and Verification,” a proposal developed with Dr. Abeer Alkhwaldi, considers how fabricated security claims can influence trust, verification effort and organizational decisions. Professor Basyal reports presenting this ongoing work. The planned pilot is not a report of completed results. The conference was hosted by the University of Nebraska–Lincoln College of Business.",
+      "cover": "AI trust & verification",
+      "sourceNote": "Faculty-reported presentation; conference date and venue confirmed by NEBA.",
+      "links": [
+        {
+          "label": "Conference information · NEBA",
+          "url": "https://neb-a.org/2026/09/18/2026-conference/"
+        }
+      ]
+    },
+    {
+      "id": "mwais-2026",
+      "date": "2026-05-22",
+      "dateLabel": "May 21–22, 2026",
+      "category": "Student success",
+      "venue": "MWAIS 2026 · Ohio University, Athens",
+      "title": "Student-led machine learning research reaches MWAIS 2026",
+      "summary": "DSU students Srinivasa Reddy Arekuti and Sai Mounika Chintalapudi led a conference presentation on reliable human-activity classification. Professor Basyal supported their work as mentor and coauthor.",
+      "body": "Their paper, “Sit Less, Move More: A Quasi-Experimental Benchmarking (QEB) of Machine Learning for Reliable Activity Classification,” is published in the Midwest Association for Information Systems 2026 proceedings. The project highlights student-driven research in applied machine learning and the importance of reliable evaluation. Professor Basyal is listed as a coauthor and as a program committee member; the students led the presentation while Professor Basyal supported their research as mentor.",
+      "cover": "MWAIS 2026",
+      "sourceNote": "Student presentation and mentorship confirmed by Professor Basyal; authorship and committee listing confirmed by AIS and Ohio University.",
+      "links": [
+        {
+          "label": "Read the proceedings · AIS eLibrary",
+          "url": "https://aisel.aisnet.org/mwais2026/38/"
+        },
+        {
+          "label": "Conference committee · Ohio University",
+          "url": "https://sites.ohio.edu/mwais/committee/"
+        },
+        {
+          "label": "Conference program information",
+          "url": "https://sites.ohio.edu/mwais/"
+        }
+      ]
+    },
+    {
+      "id": "data-analytics-2026",
+      "date": "2026-03-25",
+      "dateLabel": "March 25, 2026",
+      "category": "Student success",
+      "venue": "Dakota State University × Sanford Health",
+      "title": "Faculty mentorship helps Data Diggers earn joint second place",
+      "summary": "Professor Basyal advised DSU’s Data Diggers team as it tied for second place in the fourth annual DSU–Sanford Health Data Analytics Competition.",
+      "body": "Anshu Adhikari, Sarad Gaihre and Aagat Adhikari tackled the challenge of forecasting emergency department arrivals and hospital admissions. The competition drew 25 teams across eight universities. Their result demonstrates the value of applying analytics to healthcare operations and translating data into decisions.",
+      "cover": "Data analytics in action",
+      "sourceNote": "Official Dakota State University news coverage.",
+      "links": [
+        {
+          "label": "Competition results · DSU",
+          "url": "https://dsu.edu/news/2026/03/data-analytics-winners.html"
+        },
+        {
+          "label": "Competition preview · DSU",
+          "url": "https://dsu.edu/news/2026/03/2026-data-analytics-competition.html"
+        },
+        {
+          "label": "Event gallery post · DSU on X",
+          "url": "https://x.com/DakotaState/status/2037162492657311997"
+        }
+      ]
+    },
+    {
+      "id": "icis-2025-treo",
+      "date": "2025-12-17",
+      "dateLabel": "December 14–17, 2025",
+      "category": "Conferences",
+      "venue": "International Conference on Information Systems · Nashville, Tennessee",
+      "title": "ICIS 2025 TREO: research on improving aerial-image detection",
+      "summary": "Professor Basyal, Bijay Shakya and Piyush Vyas contributed a TREO research presentation exploring false detections in unmanned aerial vehicle imagery.",
+      "body": "The work, “Mitigation of False Detections in Aerial Based Images (UAV): A Systematic Literature Review,” examines a practical challenge in computer vision. The TREO format provides an opportunity for the information systems community to discuss emerging research and future directions. The contribution is archived in the AIS eLibrary.",
+      "cover": "ICIS 2025 TREO",
+      "image": {
+        "url": "https://cdn.ymaws.com/ais.site-ym.com/resource/resmgr/icis/2025/icis_2025_500x500.png",
+        "alt": "Official ICIS 2025 emblem, Nashville, December 14–17",
+        "credit": "Conference emblem: Association for Information Systems (not an event photograph).",
+        "fit": "contain",
+        "source": "https://aisnet.org/page/ICISPage"
+      },
+      "sourceNote": "Official AIS TREO record; the visual is the conference emblem, not a photograph of the presentation.",
+      "links": [
+        {
+          "label": "Official TREO record · AIS eLibrary",
+          "url": "https://aisel.aisnet.org/treos_icis2025/191/"
+        },
+        {
+          "label": "Official conference photo catalog · AIS",
+          "url": "https://aisnet.org/page/icis2025photos"
+        },
+        {
+          "label": "ICIS 2025 conference website",
+          "url": "https://icis2025.aisconferences.org/"
+        }
+      ]
+    },
+    {
+      "id": "snas-2025",
+      "date": "2025-10-10",
+      "dateLabel": "October 10, 2025",
+      "category": "Conferences",
+      "venue": "SNAS Interdisciplinary Research Conference · Fairleigh Dickinson University",
+      "title": "Examining ChatGPT adoption in higher education",
+      "summary": "Dr. Muhammet Dinc and Professor Basyal are listed in the 2025 SNAS conference program for a research proposal about student and faculty perceptions of ChatGPT.",
+      "body": "The proposed study seeks to understand acceptance of large language models in higher education. It connects emerging AI tools with the human and organizational factors that influence technology use in teaching and learning.",
+      "cover": "AI in higher education",
+      "sourceNote": "Conference program listing; does not claim completed findings or identify an individual speaker.",
+      "links": [
+        {
+          "label": "Official conference program · SNAS (PDF)",
+          "url": "https://snascholars.org/wp-content/uploads/2025/10/SNAS-2025-Conference-Program-V4-1.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "id": "dsu-faculty-2025",
+      "date": "2025-08",
+      "dateLabel": "August 2025",
+      "category": "University news",
+      "venue": "Dakota State University · College of Business & Information Systems",
+      "title": "Professor Basyal joins Dakota State University",
+      "summary": "Dakota State University welcomed Professor Ganga Prasad Basyal as an Assistant Professor of Information Systems in its College of Business & Information Systems.",
+      "body": "The appointment supports the university’s teaching and research in information systems, artificial intelligence and analytics. Professor Basyal announced the appointment on LinkedIn, and the university included him in its new-faculty announcement.",
+      "cover": "Welcome to DSU",
+      "image": {
+        "url": "https://dsu.edu/news/2025/08/Photo%20files/new-faculty-thumbnail.jpg",
+        "alt": "Dakota State University’s 2025 new faculty group photograph",
+        "credit": "New faculty group photo: Dakota State University.",
+        "fit": "contain",
+        "source": "https://dsu.edu/news/2025/08/dsu-adds-10-faculty.html"
+      },
+      "sourceNote": "Official university announcement and Professor Basyal’s public post.",
+      "links": [
+        {
+          "label": "University announcement · DSU",
+          "url": "https://dsu.edu/news/2025/08/dsu-adds-10-faculty.html"
+        },
+        {
+          "label": "Professor Basyal’s LinkedIn announcement",
+          "url": "https://www.linkedin.com/posts/gangabasyal_dsubis-activity-7364084547128348672-iCBF"
+        }
+      ]
+    },
+    {
+      "id": "doctoral-2025",
+      "date": "2025-05",
+      "dateLabel": "Spring 2025",
+      "category": "Recognition",
+      "venue": "Dakota State University · Commencement",
+      "title": "Celebrating a doctorate in Information Systems",
+      "summary": "Professor Basyal earned a Ph.D. in Information Systems, specializing in Analytics and Decision Support. DSU faculty celebrated the spring 2025 doctoral graduates in public commencement posts.",
+      "body": "His dissertation investigated the relationship between medical-image data characteristics and the effectiveness of multi-stage transfer learning. This work connects machine learning methodology with practical healthcare imaging applications.",
+      "cover": "Doctoral commencement",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQFqr3oueBj65Q/feedshare-shrink_800/B56ZbB8TyaGsAk-/0/1747010535379?e=2147483647&t=O5gbEEhl_ECnB4c0tmsuH8PNAOlCHQ9ZQsQTMRcQKgU&v=beta",
+        "alt": "Spring 2025 DSU Information Systems doctoral graduates and faculty in commencement regalia",
+        "credit": "Commencement group photograph: Dr. Cherie Noteboom’s public LinkedIn post.",
+        "fit": "contain",
+        "source": "https://www.linkedin.com/posts/cherie-noteboom-5299ba99_dakota-state-university-phd-is-graduates-activity-7327493281032916992-1CKQ"
+      },
+      "sourceNote": "Institutional dissertation record and public faculty commencement posts.",
+      "links": [
+        {
+          "label": "Commencement post · Dr. Cherie Noteboom",
+          "url": "https://www.linkedin.com/posts/cherie-noteboom-5299ba99_dakota-state-university-phd-is-graduates-activity-7327493281032916992-1CKQ"
+        },
+        {
+          "label": "Graduation post · Dr. Omar El-Gayar",
+          "url": "https://www.linkedin.com/posts/elgayaro_doctoraleducation-mentorship-gratitude-activity-7330369870292766720-c3Xw"
+        },
+        {
+          "label": "Dissertation · Beadle Scholar",
+          "url": "https://scholar.dsu.edu/theses/480/"
+        }
+      ]
+    }
+  ]
+}
