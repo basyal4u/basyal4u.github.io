@@ -11,7 +11,7 @@ function render(){
    <div class="pub-year"><strong>${x.year}</strong><span>${esc(x.type)}</span></div>
    <div class="pub-body">
     <div class="pub-title-wrap"><a class="pub-title" href="${safeUrl(x.url)}" target="_blank" rel="noopener" aria-describedby="tldr-${i}">${esc(x.title)} <span aria-hidden="true">↗</span></a><div class="pub-tldr" id="tldr-${i}" role="tooltip"><strong>TL;DR</strong><p>${esc(x.tldr)}</p></div></div>
-    <p class="pub-authors">${esc(x.authors)}</p><p class="pub-venue">${esc(x.venue)}${x.doi?` · DOI: ${esc(x.doi)}`:''}</p>
+    <p class="pub-authors">${esc(x.authors)}</p><p class="pub-venue">${esc(x.venue)}${x.doi?` · DOI: ${esc(x.doi)}`:''}${(x.relatedVersions||[]).filter(v=>safeUrl(v.url)!=='#').map(v=>` · <a href="${safeUrl(v.url)}" target="_blank" rel="noopener noreferrer">${esc(v.label)} ↗</a>`).join('')}</p>
     <div class="pub-topics">${(x.topics||[]).map(t=>`<span>${esc(t)}</span>`).join('')}${x.openAccess?'<span class="open-tag">Open access</span>':''}</div>
     <details class="citation-details"><summary>Bibliography entry</summary><div><p>${esc(x.citation)}</p><button class="copy-citation" data-id="${esc(x.id)}">Copy citation</button></div></details>
    </div></article>`).join('');

@@ -16,6 +16,7 @@ function update(){
     if(visible)shown++;
   });
   count.textContent=String(shown);
+  const label=document.getElementById('mediaCountLabel');if(label)label.textContent=shown===1?'story':'stories';
   empty.hidden=shown!==0;
 }
 controls.querySelectorAll('[data-media-filter]').forEach(btn=>btn.addEventListener('click',()=>{

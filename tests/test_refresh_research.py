@@ -40,3 +40,10 @@ class DiscoveryTest(unittest.TestCase):
             rows=r.dsu_news(set())
         self.assertEqual(len(rows),1)
         self.assertEqual(rows[0]['url'],'https://dsu.edu/news/2027/01/test.html')
+
+    def test_apostrophe_versions_deduplicate(self):
+        a=r.crossref_record(self.raw());b=copy.deepcopy(a)
+        a["title"]="Salesperson’s relationship";b["title"]="Salesperson's relationship";b["doi"]="10.1234/version";b["url"]="https://doi.org/10.1234/version"
+        data={"items":[a],"mentions":[]}
+        r.merge(data,[b],[])
+        self.assertEqual(len(data["items"]),1)

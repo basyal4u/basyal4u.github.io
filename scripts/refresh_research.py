@@ -26,7 +26,7 @@ def clean(value):
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", str(value or ""))).split())
 
 def norm(value):
-    return " ".join(re.findall(r"[a-z0-9]+", unicodedata.normalize("NFKD", clean(value)).encode("ascii","ignore").decode().lower()))
+    return " ".join(re.findall(r"[a-z0-9]+", unicodedata.normalize("NFKD", re.sub(r"[’‘ʼ']","",clean(value))).encode("ascii","ignore").decode().lower()))
 
 def is_basyal(name, affiliation, others):
     n=norm(name)
@@ -195,7 +195,8 @@ def merge(data, records, mentions):
 def static_html(data, page):
     e=html.escape; records=[]
     for r in data["items"]:
-        records.append(f'<article class="pub-record"><div class="pub-year"><strong>{r["year"]}</strong><span>{e(r["type"])}</span></div><div class="pub-body"><a class="pub-title" href="{e(r["url"],quote=True)}" target="_blank" rel="noopener noreferrer">{e(r["title"])} ↗</a><p class="pub-authors">{e(r["authors"])}</p><p class="pub-venue">{e(r["venue"])}</p><details class="citation-details"><summary>Bibliography entry</summary><p>{e(r["citation"])}</p></details></div></article>')
+        related="".join(f' · <a href="{e(v["url"],quote=True)}" target="_blank" rel="noopener noreferrer">{e(v["label"])} ↗</a>' for v in r.get("relatedVersions",[]) if urlsplit(v.get("url","")).scheme=="https" and urlsplit(v.get("url","")).hostname)
+        records.append(f'<article class="pub-record"><div class="pub-year"><strong>{r["year"]}</strong><span>{e(r["type"])}</span></div><div class="pub-body"><a class="pub-title" href="{e(r["url"],quote=True)}" target="_blank" rel="noopener noreferrer">{e(r["title"])} ↗</a><p class="pub-authors">{e(r["authors"])}</p><p class="pub-venue">{e(r["venue"])}{related}</p><details class="citation-details"><summary>Bibliography entry</summary><p>{e(r["citation"])}</p></details></div></article>')
     mentions=[f'<article class="card"><div class="eyebrow">{e(m["source"])} · {e(m["date"])}</div><h3><a href="{e(m["url"],quote=True)}" target="_blank" rel="noopener noreferrer">{e(m["title"])} ↗</a></h3><p>{e(m["summary"])}</p></article>' for m in data.get("mentions",[])]
     for marker,values in [("PUB",records),("MENTION",mentions)]:
         page=re.sub(f"<!-- {marker}_FALLBACK_START -->.*?<!-- {marker}_FALLBACK_END -->",lambda _:f"<!-- {marker}_FALLBACK_START -->"+"".join(values)+f"<!-- {marker}_FALLBACK_END -->",page,flags=re.S)
