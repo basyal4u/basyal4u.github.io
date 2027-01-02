@@ -57,7 +57,7 @@ class WebsiteTest(unittest.TestCase):
 
     def test_publication_and_project_fallback(self):
         data = json.loads((ROOT/"data/publications.json").read_text())
-        html = (ROOT/"publications.html").read_text()
+        html = (ROOT/"research.html").read_text()
         self.assertIn(f'id="pubCount">{len(data["items"])}<', html)
         self.assertEqual(html.count('class="pub-record"'), len(data["items"]))
         projects = json.loads((ROOT/"data/projects.json").read_text())

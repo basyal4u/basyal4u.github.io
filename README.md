@@ -26,7 +26,7 @@ Do not add a live `CNAME` file before purchasing/configuring the domain.
 - Teaching — BADM-201 hub
 - AI Lab — public practice simulations and a local sample readiness checker; official coursework is in Teaching Labs
 - Advanced AI Lab Studio — ten future-course modules, including authorship calibration and LLM sampling
-- Students & Projects — mentoring + approved showcase workflow
+- Research & Publications — consolidated scholarly output, research projects, verified coverage and mentoring
 - Professional — awards, membership, service, skills, industry
 - Student Signal — business, IS, AI/ML/DL/LLM news refreshed from publisher feeds every 48 hours
 - Contact — privacy-friendly mailto form
@@ -42,7 +42,7 @@ Do not add a live `CNAME` file before purchasing/configuring the domain.
 5. In GitHub, replace `data/news.json` with the exported file.
 
 ### Publications
-Edit `data/publications.json`. The Publications page updates automatically.
+Edit `data/publications.json`. Run `python scripts/refresh_research.py --render-only` to update the static fallback on the merged Research page. A scheduled GitHub Action checks Crossref, arXiv, DSU Beadle Scholar, AIS eLibrary, and the official DSU news index weekly. It keeps previous records when a source is inaccessible and requests a Pages build after updating. Name-only results are not treated as verified; machine-discovered scholarly records require affiliation/coauthor evidence (or exact full name from an official repository). Conference programs and press outside these sources require manual verification.
 
 ### Research projects
 Edit `data/projects.json`. Research cards update automatically.
@@ -50,7 +50,7 @@ Edit `data/projects.json`. Research cards update automatically.
 ## Important verification notes
 - The old CV had obsolete ABD language and a BHSU email. The website uses the completed 2025 PhD and DSU role.
 - Google Scholar snapshot on the site: **279 citations, h-index 9, i10-index 8 (August 2026)**. Keep the date whenever metrics are updated.
-- The two BHSU undergraduate research mentee records were not reliably discoverable during build. The Student page includes a clearly labeled verification-pending placeholder instead of inventing names or titles.
+- The two BHSU undergraduate research mentee records were not reliably discoverable during build. The merged Research page includes a clearly labeled verification-pending placeholder instead of inventing names or titles.
 - Verify new publication records and current citation figures before publishing updates.
 
 ## Technical notes

@@ -1,0 +1,33 @@
+name: Refresh research and publications
+on:
+  schedule:
+    - cron: '27 12 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: research-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests
+      - run: python scripts/refresh_research.py
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m unittest discover -s tests
+          git config user.name "Research Metadata Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/publications.json research.html
+          git diff --cached --quiet || git commit -m "Refresh verified research metadata"
+          git pull --rebase origin main
+          git push
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"

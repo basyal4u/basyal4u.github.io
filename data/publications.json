@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-26",
+  "updated": "2027-01-01",
   "metrics": {
     "citations": 279,
     "hIndex": 9,
@@ -58,6 +58,60 @@
       "citation": "Basyal, G. P. (2025). Impact of data characteristics on the effectiveness of multi-stage transfer learning using MRI medical images (Doctoral dissertation, Dakota State University)."
     },
     {
+      "id": "icis-treos-2025",
+      "year": 2025,
+      "type": "Presentation",
+      "title": "Mitigation of False Detections in Aerial Based Images (UAV): A Systematic Literature Review",
+      "authors": "Bijay Shakya; Piyush Vyas; Ganga Basyal",
+      "venue": "ICIS 2025 TREOS, paper 191",
+      "url": "https://aisel.aisnet.org/treos_icis2025/191/",
+      "openAccess": true,
+      "topics": [
+        "Machine Learning",
+        "UAV",
+        "Computer Vision"
+      ],
+      "tldr": "Conference TREO contribution reviewing approaches to false detections in aerial imagery.",
+      "citation": "Bijay Shakya; Piyush Vyas; Ganga Basyal (2025). Mitigation of False Detections in Aerial Based Images (UAV): A Systematic Literature Review. ICIS 2025 TREOS, paper 191. https://aisel.aisnet.org/treos_icis2025/191/",
+      "source": "Verified public record"
+    },
+    {
+      "id": "snas-2025-llm-adoption",
+      "year": 2025,
+      "type": "Conference",
+      "title": "Understanding Student and Faculty Perceptions of ChatGPT and the Acceptance of Large Language Models in Higher Education",
+      "authors": "Muhammet Sait Dinc; Ganga Prasad Basyal",
+      "venue": "SNAS 4th Interdisciplinary Research Conference Proceedings, pp. 78–84",
+      "url": "https://snascholars.org/wp-content/uploads/2025/11/4th-Interdisciplinary-Research-Conference-Proceedings-1.pdf#page=78",
+      "openAccess": true,
+      "topics": [
+        "Information Systems",
+        "Higher Education",
+        "Responsible AI"
+      ],
+      "tldr": "A proposed study of AI adoption in higher education, grounded in the UTAUT technology-acceptance model; also listed in the conference program.",
+      "citation": "Muhammet Sait Dinc; Ganga Prasad Basyal (2025). Understanding Student and Faculty Perceptions of ChatGPT and the Acceptance of Large Language Models in Higher Education. SNAS 4th Interdisciplinary Research Conference Proceedings, pp. 78–84. https://snascholars.org/wp-content/uploads/2025/11/4th-Interdisciplinary-Research-Conference-Proceedings-1.pdf#page=78",
+      "source": "Verified public record"
+    },
+    {
+      "id": "crowdfunding-lda-2024",
+      "year": 2024,
+      "type": "Journal",
+      "title": "A Latent Dirichlet Allocation (LDA) Semantic Text Analytics Approach to Explore Topical Features in Charity Crowdfunding Campaigns",
+      "authors": "Prathamesh Muzumdar; George Kurian; Ganga Prasad Basyal",
+      "venue": "Asian Journal of Economics, Business and Accounting, 24(1)",
+      "doi": "10.9734/AJEBA/2024/v24i11207",
+      "url": "https://doi.org/10.9734/AJEBA/2024/v24i11207",
+      "openAccess": true,
+      "topics": [
+        "Text Analytics",
+        "Crowdfunding",
+        "Business Analytics"
+      ],
+      "tldr": "Uses LDA topic modeling and a random-forest classifier to uncover themes in charity-campaign narratives and connect textual and numeric features to campaign success.",
+      "citation": "Muzumdar, P., Kurian, G., & Basyal, G. P. (2024). A latent Dirichlet allocation (LDA) semantic text analytics approach to explore topical features in charity crowdfunding campaigns. Asian Journal of Economics, Business and Accounting, 24(1). https://doi.org/10.9734/AJEBA/2024/v24i11207"
+    },
+    {
       "id": "arxiv-2410-16711",
       "year": 2024,
       "type": "Preprint",
@@ -94,22 +148,22 @@
       "citation": "Muzumdar, P., Bhosale, A., Basyal, G. P., & Kurian, G. (2024). Navigating the Docker ecosystem: A comprehensive taxonomy and survey. Asian Journal of Research in Computer Science, 17(1). https://doi.org/10.9734/AJRCOS/2024/v17i1411"
     },
     {
-      "id": "crowdfunding-lda-2024",
-      "year": 2024,
+      "id": "stem-policy-2023",
+      "year": 2023,
       "type": "Journal",
-      "title": "A Latent Dirichlet Allocation (LDA) Semantic Text Analytics Approach to Explore Topical Features in Charity Crowdfunding Campaigns",
-      "authors": "Prathamesh Muzumdar; George Kurian; Ganga Prasad Basyal",
-      "venue": "Asian Journal of Economics, Business and Accounting, 24(1)",
-      "doi": "10.9734/AJEBA/2024/v24i11207",
-      "url": "https://doi.org/10.9734/AJEBA/2024/v24i11207",
+      "title": "Econometrics Modelling Approach to Examine the Effect of STEM Policy Changes on Asian Students’ Enrollment Decision in USA",
+      "authors": "Prathamesh Muzumdar; George Kurian; Ganga Prasad Basyal; Apoorva Muley",
+      "venue": "Asian Journal of Education and Social Studies, 48(2)",
+      "doi": "10.9734/AJESS/2023/v48i21062",
+      "url": "https://doi.org/10.9734/AJESS/2023/v48i21062",
       "openAccess": true,
       "topics": [
-        "Text Analytics",
-        "Crowdfunding",
-        "Business Analytics"
+        "Econometrics",
+        "STEM Policy",
+        "Higher Education"
       ],
-      "tldr": "Uses LDA topic modeling and a random-forest classifier to uncover themes in charity-campaign narratives and connect textual and numeric features to campaign success.",
-      "citation": "Muzumdar, P., Kurian, G., & Basyal, G. P. (2024). A latent Dirichlet allocation (LDA) semantic text analytics approach to explore topical features in charity crowdfunding campaigns. Asian Journal of Economics, Business and Accounting, 24(1). https://doi.org/10.9734/AJEBA/2024/v24i11207"
+      "tldr": "Applies a difference-in-differences design to examine how the 2008 STEM OPT extension influenced Asian international students’ decisions to enroll in U.S. STEM programs.",
+      "citation": "Muzumdar, P., Kurian, G., Basyal, G. P., & Muley, A. (2023). Econometrics modelling approach to examine the effect of STEM policy changes on Asian students’ enrollment decision in USA. Asian Journal of Education and Social Studies, 48(2). https://doi.org/10.9734/AJESS/2023/v48i21062"
     },
     {
       "id": "ai-risk-health-2023",
@@ -130,22 +184,21 @@
       "citation": "Muley, A., Muzumdar, P., Kurian, G., & Basyal, G. P. (2023). Risk of AI in healthcare: A comprehensive literature review and study framework. Asian Journal of Medicine and Health, 21(10). https://doi.org/10.9734/AJMAH/2023/v21i10903"
     },
     {
-      "id": "stem-policy-2023",
+      "id": "amcis-2023-care",
       "year": 2023,
-      "type": "Journal",
-      "title": "Econometrics Modelling Approach to Examine the Effect of STEM Policy Changes on Asian Students’ Enrollment Decision in USA",
-      "authors": "Prathamesh Muzumdar; George Kurian; Ganga Prasad Basyal; Apoorva Muley",
-      "venue": "Asian Journal of Education and Social Studies, 48(2)",
-      "doi": "10.9734/AJESS/2023/v48i21062",
-      "url": "https://doi.org/10.9734/AJESS/2023/v48i21062",
+      "type": "Conference",
+      "title": "Studying the Relationship Between Timely and Effective Care, Preventive Care, and Patient Hospital Recommendation",
+      "authors": "Piyush Vyas; Martinson Ofori; Insu Park; Prathamesh Muzumdar; Ganga Prasad Basyal",
+      "venue": "AMCIS 2023; DSU Beadle Scholar record 424",
+      "url": "https://scholar.dsu.edu/bispapers/424/",
       "openAccess": true,
       "topics": [
-        "Econometrics",
-        "STEM Policy",
-        "Higher Education"
+        "Healthcare",
+        "Business Analytics"
       ],
-      "tldr": "Applies a difference-in-differences design to examine how the 2008 STEM OPT extension influenced Asian international students’ decisions to enroll in U.S. STEM programs.",
-      "citation": "Muzumdar, P., Kurian, G., Basyal, G. P., & Muley, A. (2023). Econometrics modelling approach to examine the effect of STEM policy changes on Asian students’ enrollment decision in USA. Asian Journal of Education and Social Studies, 48(2). https://doi.org/10.9734/AJESS/2023/v48i21062"
+      "tldr": "Examines relationships between emergency department care, preventive care, and hospital recommendations.",
+      "citation": "Piyush Vyas; Martinson Ofori; Insu Park; Prathamesh Muzumdar; Ganga Prasad Basyal (2023). Studying the Relationship Between Timely and Effective Care, Preventive Care, and Patient Hospital Recommendation. AMCIS 2023; DSU Beadle Scholar record 424. https://scholar.dsu.edu/bispapers/424/",
+      "source": "Verified public record"
     },
     {
       "id": "student-mental-health-2022",
@@ -201,22 +254,22 @@
       "citation": "Basyal, G. P., Zeng, D., Bishop, D., & Rimal, B. P. (2021). Comparative study of CNN models for brain tumor classification: Computational efficiency versus accuracy. AMCIS 2021 Proceedings."
     },
     {
-      "id": "retail-operations-2020",
+      "id": "nlp-healthcare-2020",
       "year": 2020,
-      "type": "Journal",
-      "title": "Moderating Effects of Retail Operations and Hard-Sell Sales Techniques on Salesperson’s Interpersonal Skills and Customer Repurchase Intention",
-      "authors": "Prathamesh Muzumdar; Ganga Prasad Basyal; Piyush Vyas",
-      "venue": "Journal of Management Research, 13(1)",
-      "doi": "10.5296/jmr.v13i1.18044",
-      "url": "https://doi.org/10.5296/jmr.v13i1.18044",
+      "type": "Conference",
+      "title": "A Systematic Review of Natural Language Processing for Knowledge Management in Healthcare",
+      "authors": "Ganga Prasad Basyal; Bhaskar Prasad Rimal; David Zeng",
+      "venue": "Computer Science & Information Technology",
+      "doi": "10.5121/csit.2020.100921",
+      "url": "https://doi.org/10.5121/csit.2020.100921",
       "openAccess": true,
       "topics": [
-        "Retail",
-        "Sales",
-        "Customer Behavior"
+        "NLP",
+        "Knowledge Management",
+        "Healthcare"
       ],
-      "tldr": "Shows how operational friction and hard-sell practices can weaken the positive relationship between salesperson interpersonal skills and customers’ intention to repurchase.",
-      "citation": "Muzumdar, P., Basyal, G. P., & Vyas, P. (2020). Moderating effects of retail operations and hard-sell sales techniques on salesperson’s interpersonal skills and customer repurchase intention. Journal of Management Research, 13(1). https://doi.org/10.5296/jmr.v13i1.18044"
+      "tldr": "Reviews how natural-language processing supports knowledge management in healthcare and organizes the field’s methods, applications, and research opportunities.",
+      "citation": "Basyal, G. P., Rimal, B. P., & Zeng, D. (2020). A systematic review of natural language processing for knowledge management in healthcare. Computer Science & Information Technology. https://doi.org/10.5121/csit.2020.100921"
     },
     {
       "id": "student-retention-2020",
@@ -237,24 +290,6 @@
       "citation": "Muzumdar, P., Basyal, G. P., & Vyas, P. (2020). Antecedents of student retention: A predictive modelling approach. International Journal of Contemporary Research and Review, 11(11). https://doi.org/10.15520/ijcrr.v11i11.860"
     },
     {
-      "id": "nlp-healthcare-2020",
-      "year": 2020,
-      "type": "Conference",
-      "title": "A Systematic Review of Natural Language Processing for Knowledge Management in Healthcare",
-      "authors": "Ganga Prasad Basyal; Bhaskar Prasad Rimal; David Zeng",
-      "venue": "Computer Science & Information Technology",
-      "doi": "10.5121/csit.2020.100921",
-      "url": "https://doi.org/10.5121/csit.2020.100921",
-      "openAccess": true,
-      "topics": [
-        "NLP",
-        "Knowledge Management",
-        "Healthcare"
-      ],
-      "tldr": "Reviews how natural-language processing supports knowledge management in healthcare and organizes the field’s methods, applications, and research opportunities.",
-      "citation": "Basyal, G. P., Rimal, B. P., & Zeng, D. (2020). A systematic review of natural language processing for knowledge management in healthcare. Computer Science & Information Technology. https://doi.org/10.5121/csit.2020.100921"
-    },
-    {
       "id": "mstl-data-quality-2020",
       "year": 2020,
       "type": "Conference",
@@ -270,6 +305,64 @@
       ],
       "tldr": "Proposes a four-stage transfer-learning design to investigate how MRI image quality, quantity, domain adaptation, and computational complexity affect medical-image models.",
       "citation": "Basyal, G. P., & Zeng, D. (2020). Impact of data quality and quantity on its effectiveness on multi-stage transfer learning using MRI medical images. South Dakota Data Science Symposium."
+    },
+    {
+      "id": "retail-operations-2020",
+      "year": 2020,
+      "type": "Journal",
+      "title": "Moderating Effects of Retail Operations and Hard-Sell Sales Techniques on Salesperson’s Interpersonal Skills and Customer Repurchase Intention",
+      "authors": "Prathamesh Muzumdar; Ganga Prasad Basyal; Piyush Vyas",
+      "venue": "Journal of Management Research, 13(1)",
+      "doi": "10.5296/jmr.v13i1.18044",
+      "url": "https://doi.org/10.5296/jmr.v13i1.18044",
+      "openAccess": true,
+      "topics": [
+        "Retail",
+        "Sales",
+        "Customer Behavior"
+      ],
+      "tldr": "Shows how operational friction and hard-sell practices can weaken the positive relationship between salesperson interpersonal skills and customers’ intention to repurchase.",
+      "citation": "Muzumdar, P., Basyal, G. P., & Vyas, P. (2020). Moderating effects of retail operations and hard-sell sales techniques on salesperson’s interpersonal skills and customer repurchase intention. Journal of Management Research, 13(1). https://doi.org/10.5296/jmr.v13i1.18044"
+    },
+    {
+      "id": "mwdh-2018-diabetes",
+      "year": 2018,
+      "type": "Presentation",
+      "title": "Exploring Drivers for Diabetes in the US: A Data Mining Approach",
+      "authors": "Ganga Prasad Basyal; David Zeng; Omar El-Gayar",
+      "venue": "Midwest Big Data Hub 2018 All Hands Meeting · published abstract",
+      "url": "https://midwestbigdatahub.org/wp-content/uploads/2018/11/AHM2018_Basyal_abstract.pdf",
+      "openAccess": true,
+      "topics": [
+        "Machine Learning",
+        "Healthcare"
+      ],
+      "tldr": "A research abstract on diabetes risk factors and the use of data-mining models in clinical decision support.",
+      "citation": "Ganga Prasad Basyal; David Zeng; Omar El-Gayar (2018). Exploring Drivers for Diabetes in the US: A Data Mining Approach. Midwest Big Data Hub 2018 All Hands Meeting · published abstract. https://midwestbigdatahub.org/wp-content/uploads/2018/11/AHM2018_Basyal_abstract.pdf",
+      "source": "Verified public record"
+    }
+  ],
+  "mentions": [
+    {
+      "title": "DSU Sweeps Data Analytics Competition",
+      "date": "2026-03-25",
+      "url": "https://dsu.edu/news/2026/03/data-analytics-winners.html",
+      "source": "Dakota State University",
+      "summary": "Names Professor Basyal as the advisor to the Data Diggers team, which tied for second place."
+    },
+    {
+      "title": "DSU, Sanford Health Hosting Data Analytics Competition",
+      "date": "2026-03-17",
+      "url": "https://dsu.edu/news/2026/03/2026-data-analytics-competition.html",
+      "source": "Dakota State University",
+      "summary": "Identifies Professor Basyal as a faculty advisor for a finalist team."
+    },
+    {
+      "title": "DSU Adds 10 New Faculty",
+      "date": "2025-08",
+      "url": "https://dsu.edu/news/2025/08/dsu-adds-10-faculty.html",
+      "source": "Dakota State University",
+      "summary": "Announces his appointment to the College of Business and Information Systems."
     }
   ]
 }
