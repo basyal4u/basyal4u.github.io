@@ -1,5 +1,6 @@
 import copy
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
@@ -24,3 +25,18 @@ class DiscoveryTest(unittest.TestCase):
         row=r.crossref_record(self.raw());row['title']='<script>bad</script>';d={'items':[row],'mentions':[],'updated':'2027-01-01'}
         page=r.static_html(d,'<strong id="orbitCount">14<br></strong><!-- PUB_FALLBACK_START --><!-- PUB_FALLBACK_END -->')
         self.assertIn('id="orbitCount">1',page);self.assertIn('&lt;script&gt;',page);self.assertNotIn('<script>bad',page)
+
+    def test_repository_rss_named_candidates_only(self):
+        feed=b'<rss><channel><item><title>A new conference presentation</title><author>Ganga Prasad Basyal</author><link>https://scholar.dsu.edu/bispapers/999/</link></item><item><title>Unrelated research</title><author>Someone Else</author><link>https://scholar.dsu.edu/bispapers/998/</link></item></channel></rss>'
+        with patch.object(r,'get',return_value=feed):
+            self.assertEqual(r.repository_rss('https://scholar.dsu.edu'),['https://scholar.dsu.edu/bispapers/999/'])
+    def test_official_news_categories_relative_links_and_author(self):
+        page=b'<a href="2027/01/test.html">Latest research</a><a href="2027/01/other.html">Someone else</a>'
+        def get(url,**kwargs):
+            if url.endswith(('business-info-systems.html','research.html','all-news.html')):return page
+            if url.endswith('test.html'):return b'<main><h1>Faculty presentation</h1><p>Professor Ganga Prasad Basyal presented a proposal.</p></main>'
+            return b'<main><h1>Unrelated</h1><p>Other scholar</p></main>'
+        with patch.object(r,'get',side_effect=get):
+            rows=r.dsu_news(set())
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0]['url'],'https://dsu.edu/news/2027/01/test.html')

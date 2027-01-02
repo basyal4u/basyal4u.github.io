@@ -3,6 +3,12 @@ on:
   schedule:
     - cron: '27 12 * * 1'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/refresh_research.py
+      - tests/test_refresh_research.py
+      - .github/workflows/refresh-research.yml
 permissions:
   contents: write
   pages: write

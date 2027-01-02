@@ -33,8 +33,8 @@ def is_basyal(name, affiliation, others):
     if n not in NAME: return False
     return any(i in norm(affiliation) for i in INSTITUTIONS) or bool(set(map(norm,others)) & COLLABORATORS)
 
-def get(url, limit=3_000_000):
-    with urlopen(Request(url,headers={"User-Agent":UA,"Accept":"application/json, application/atom+xml, text/html, */*"}),timeout=18) as r:
+def get(url, limit=3_000_000, timeout=18):
+    with urlopen(Request(url,headers={"User-Agent":UA,"Accept":"application/json, application/atom+xml, text/html, */*"}),timeout=timeout) as r:
         # Avoid unintended redirect fetches outside the official source hosts.
         if urlsplit(r.url).hostname != urlsplit(url).hostname: raise ValueError("Unexpected redirect")
         raw=r.read(limit+1)
@@ -103,15 +103,36 @@ class Meta(HTMLParser):
         if self.heading and not self.skip:self.h1.append(data)
     def one(self,key):return clean((self.meta.get(key) or [""])[0])
 
+def repository_rss(base):
+    # Digital Commons publishes an official recent-accessions RSS feed. Only
+    # consider named candidates before following any item links.
+    root=ET.fromstring(get(base+"/recent.rss"))
+    if root.tag.rsplit("}",1)[-1].lower() not in ("rss","rdf"):raise ValueError("Unexpected repository feed")
+    links=[]
+    for item in root.iter():
+        if item.tag.rsplit("}",1)[-1]!="item":continue
+        contents=clean(" ".join(item.itertext()))
+        if not re.search(r"\b(?:Ganga(?:\s+Prasad)?\s+Basyal|Basyal,\s*Ganga(?:\s+Prasad)?)\b",contents,re.I):continue
+        for part in item:
+            if part.tag.rsplit("}",1)[-1]=="link" and part.text:links.append(part.text.strip())
+    return links
+
 def repository(base, host, label, existing):
     # Official Digital Commons author query; no crawling unrelated papers.
     url=base+"/do/search/?"+urlencode({"q":"author_lname:Basyal AND author_fname:Ganga","start":0,"context":"all"})
-    page=Meta(get(url)); links=set()
-    for link in page.links:
+    try:
+        page=Meta(get(url)); raw_links=page.links
+        if not any(re.fullmatch(r"/[a-z0-9_/-]+/\d+/?",urlsplit(urljoin(base,l)).path,re.I) for l in raw_links):
+            raw_links=repository_rss(base)
+    except Exception:
+        # An unavailable author search is not a reason to erase prior records.
+        # A separately published official feed is a supported discovery route.
+        raw_links=repository_rss(base)
+    links=set()
+    for link in raw_links:
         u=urlsplit(urljoin(base,link))
         if u.hostname==host and re.fullmatch(r"/[a-z0-9_/-]+/\d+/?",u.path,re.I) and "/do/" not in u.path:
             links.add("https://"+host+u.path.rstrip("/")+"/")
-    if not links: raise ValueError("No repository records exposed; official author search may be unavailable")
     result=[]
     for link in sorted(links)[:20]:
         if link.rstrip("/") in existing:continue
@@ -128,21 +149,35 @@ def repository(base, host, label, existing):
     return result
 
 def dsu_news(existing):
-    base="https://dsu.edu"; index=Meta(get(base+"/news/"));links=set()
-    for link in index.links:
-        u=urlsplit(urljoin(base,link))
-        if u.hostname=="dsu.edu" and re.fullmatch(r"/news/20\d\d/\d\d/[^/]+\.html",u.path,re.I):links.add(base+u.path)
-    if not links:raise ValueError("News index has no direct article links")
-    result=[]
-    for link in sorted(links,reverse=True)[:20]:
+    base="https://dsu.edu"; links=[]; seen=set(); checked=0
+    # The full archive can exceed the response budget. Use the university's
+    # official Business/IS and Research news categories first, plus all news.
+    for path in ("/news/business-info-systems.html","/news/research.html","/news/all-news.html"):
+        try:index=Meta(get(base+path,limit=8_000_000,timeout=12))
+        except Exception:continue
+        local=[]
+        for link in index.links:
+            u=urlsplit(urljoin(base+path,link))
+            if u.hostname in ("dsu.edu","www.dsu.edu") and re.fullmatch(r"/news/20\d\d/\d\d/[^/]+\.html",u.path,re.I):
+                canonical=base+u.path
+                if canonical not in local:local.append(canonical)
+        if local:
+            checked+=1
+            for canonical in local[:25]:
+                if canonical not in seen:seen.add(canonical);links.append(canonical)
+    if not checked:raise ValueError("News categories have no accessible article listings")
+    result=[]; attempted=0; available=0
+    for link in links[:30]:
         if link in existing:continue
-        try:m=Meta(get(link))
+        attempted+=1
+        try:m=Meta(get(link,timeout=8));available+=1
         except Exception:continue
         if not re.search(r"\bGanga(?:\s+Prasad)?\s+Basyal\b",clean(" ".join(m.main)),re.I):continue
         title=clean(" ".join(m.h1)) or m.one("og:title")
         if not title:continue
         date=re.search(r"/(20\d\d/\d\d)/",link).group(1).replace("/","-")
         result.append(dict(title=title,date=date,url=link,source="Dakota State University",summary="Official university news article naming Professor Basyal."))
+    if attempted and not available:raise ValueError("News articles unavailable")
     return result
 
 def merge(data, records, mentions):
@@ -179,7 +214,7 @@ def main(render_only=False):
             try:
                 rows=fetcher();states[name]="checked";(mentions if name=="DSU News" else records).extend(rows)
             except Exception as exc:
-                states[name]="unavailable";print(f"{name}: {type(exc).__name__}; retaining previous records")
+                states[name]="unavailable";print(f"{name}: {type(exc).__name__}"+(f" HTTP {exc.code}" if hasattr(exc,"code") else "")+"; retaining previous records")
         merge(data,records,mentions)
         today=dt.datetime.now(dt.timezone.utc).date().isoformat()
         data["discovery"]={"checkedAt":today,"sources":states}

@@ -42,7 +42,7 @@ Do not add a live `CNAME` file before purchasing/configuring the domain.
 5. In GitHub, replace `data/news.json` with the exported file.
 
 ### Publications
-Edit `data/publications.json`. Run `python scripts/refresh_research.py --render-only` to update the static fallback on the merged Research page. A scheduled GitHub Action checks Crossref, arXiv, DSU Beadle Scholar, AIS eLibrary, and the official DSU news index weekly. It keeps previous records when a source is inaccessible and requests a Pages build after updating. Name-only results are not treated as verified; machine-discovered scholarly records require affiliation/coauthor evidence (or exact full name from an official repository). Conference programs and press outside these sources require manual verification.
+Edit `data/publications.json`. Run `python scripts/refresh_research.py --render-only` to update the static fallback on the merged Research page. A scheduled GitHub Action checks Crossref, arXiv, DSU Beadle Scholar, AIS eLibrary, and the official DSU news categories weekly (using repository RSS as a fallback when search is unavailable). It keeps previous records when a source is inaccessible and requests a Pages build after updating. Name-only results are not treated as verified; machine-discovered scholarly records require affiliation/coauthor evidence (or exact full name from an official repository). Conference programs and press outside these sources require manual verification.
 
 ### Research projects
 Edit `data/projects.json`. Research cards update automatically.
