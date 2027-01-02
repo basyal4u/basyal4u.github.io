@@ -370,9 +370,9 @@
     "sources": {
       "Crossref": "checked",
       "arXiv": "unavailable",
-      "DSU Beadle Scholar": "unavailable",
-      "AIS eLibrary": "unavailable",
-      "DSU News": "unavailable"
+      "DSU Beadle Scholar": "checked",
+      "AIS eLibrary": "checked",
+      "DSU News": "checked"
     }
   }
 }
